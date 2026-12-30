@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>06 安全與減壓設備｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 06 安全與減壓設備</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="06_安全與減壓設備_法規.html">📜 法規</a><a class="on" href="06_安全與減壓設備_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">安全閥（安全弁）安裝工法</a><a href="#sec2">減壓站配置</a><a href="#sec3">減壓閥選型五參數</a><a href="#sec4">破真空／進氣閥</a><a href="#sec5">試運行與紀錄</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>06 安全與減壓設備｜工法</h1>
+
+<p style="color:var(--muted)">安全閥、減壓站（減壓閥）、破真空／進氣閥的安裝、調整與試驗。法規底線見 <a href="06_安全與減壓設備_法規.html">法規頁</a>。</p>
+
+<h2 id="sec1">安全閥（安全弁）安裝工法</h2>
+<div class="card">
+<ol>
+<li><b>位置</b>：直裝於鍋爐／容器<b>蒸氣空間頂部</b>，進口垂直向上、<b>直接連接</b>（中間不得轉角、縮徑、加管）；多台鍋爐共用管匯時每台各有閥或依規則設管匯安全閥。</li>
+<li><b>出口</b>：排洩管<b>短、直、通徑不低於安全閥出口</b>；導至<b>安全位置</b>（不對人行通道、進氣口、設備電器）；<b>排出口不加裝閥門</b>（鍋規：不得加裝閥）；必要時加排洩管防凍／防雨帽。</li>
+<li><b>吹洩設定</b>：單一鍋爐兩具以上時，<b>至少一具 ≤ 最高使用壓力</b>吹洩，其餘 ≤ 1.03 倍（貫流鍋爐 1.16 倍）；<b>調定後加鉛封／加鎖</b>，非經許可不得擅動。</li>
+<li><b>吹洩試驗</b>：竣工時與定期（每年）各做一次<b>全開吹洩試驗</b>——記錄吹洩壓力、回座壓力（seating）；回座不良＝閥座磨損，研磨／換閥；試驗在<b>壓力表兩具均可用</b>時進行。</li>
+<li><b>標示</b>：壓力表上以<b>色標／記號</b>標示吹洩壓力；安全閥本體掛牌（編號、設定、上次試驗日）。</li>
+</ol>
+</div>
+
+<h2 id="sec2">減壓站配置</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="減壓站配置">
+<defs><marker id="ar2" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#58a6ff"/></marker></defs>
+<g font-size="12.5" text-anchor="middle">
+<rect x="10" y="50" width="110" height="54" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="65" y="72" fill="#e6edf3">進氣</text><text x="65" y="90" fill="#8b949e" font-size="11">主蒸氣管</text>
+<rect x="140" y="50" width="120" height="54" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="200" y="72" fill="#e6edf3">① 截止閥</text><text x="200" y="90" fill="#8b949e" font-size="11">＋② 過濾器</text>
+<rect x="280" y="44" width="150" height="66" rx="8" fill="#12161d" stroke="#3fb950" stroke-width="2"/><text x="355" y="68" fill="#3fb950" font-weight="bold">③ 減壓閥</text><text x="355" y="86" fill="#8b949e" font-size="11">導閥式／直動式</text><text x="355" y="102" fill="#8b949e" font-size="11">＋驅動器（氣/電）</text>
+<rect x="450" y="50" width="130" height="54" rx="8" fill="#161b22" stroke="#d29922"/><text x="515" y="72" fill="#e6edf3">④ 下游截止閥</text><text x="515" y="90" fill="#8b949e" font-size="11">檢修隔離</text>
+<rect x="600" y="50" width="120" height="54" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="660" y="72" fill="#e6edf3">⑤ 壓力表</text><text x="660" y="90" fill="#8b949e" font-size="11">出口端（超壓目視）</text>
+<rect x="740" y="50" width="240" height="54" rx="8" fill="#12161d" stroke="#bc8cff"/><text x="860" y="72" fill="#bc8cff">⑥ 旁通管（常關）＋⑦ 下游安全閥（必要時）</text><text x="860" y="90" fill="#8b949e" font-size="11">低壓端超壓保護</text>
+<line x1="120" y1="77" x2="138" y2="77" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="260" y1="77" x2="278" y2="77" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="430" y1="77" x2="448" y2="77" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="580" y1="77" x2="598" y2="77" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar2)"/>
+<line x1="720" y1="77" x2="738" y2="77" stroke="#58a6ff" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="850" y1="104" x2="850" y2="128" stroke="#39c5cf" stroke-width="2"/>
+<text x="355" y="150" fill="#8b949e">導閥式減壓閥：導閥取出口壓力經<b>取壓管</b>回閥；取壓管自出口端引（不引自閥前）、管徑小、不結露；驅動器＝09 類儀控。</text>
+</g>
+</svg>
+</div>
+
+<h2 id="sec3">減壓閥選型五參數</h2>
+<div class="card">
+<table>
+<tr><th>參數</th><th>要點</th></tr>
+<tr><td>流量（Kv/Cv）</td><td>最大用汽量 ÷ 0.7～0.8（閥權度 margin），含峰值負荷；Kv 值型錄比對。</td></tr>
+<tr><td>壓差（ΔP）</td><td>入口最低壓力 − 出口設定壓力；<b>導閥式壓差能力上限</b>查型錄（過大須分段減壓或改直動式）。</td></tr>
+<tr><td>過熱</td><td>高過熱蒸氣用<b>耐過熱型</b>（膜片耐溫）；導閥取壓點避過熱區。</td></tr>
+<tr><td>控制方式</td><td>固定設定（導閥手調）／定差壓式／自動調節式（驅動器＋08類回授）——醫院滅蒸汽側常要<b>自動維持低壓</b>。</td></tr>
+<tr><td>安全</td><td>下游無人看守且無負荷限制時，低壓端加<b>安全閥</b>（設定＝低壓端最高允許壓力）或低壓警報＋自動切斷（08類）。</td></tr>
+</table>
+</div>
+
+<h2 id="sec4">破真空／進氣閥</h2>
+<div class="card">
+<ul>
+<li>蒸氣管<b>冷卻收縮</b>會抽負壓吸瘪管：管路高點（主汽閥後、末端）裝<b>進氣閥（破真空閥）</b>——常閉、負壓自動開、正壓自動關；<b>出口不加裝閥</b>。</li>
+<li>凝水管路回水側同理由；配管時高點預留安裝位。</li>
+</ul>
+</div>
+
+<h2 id="sec5">試運行與紀錄</h2>
+<div class="card">
+<ol>
+<li><b>減壓閥調定</b>：驅動器／導閥調至設定壓力後<b>加鎖</b>；前後壓力表讀值記錄。</li>
+<li><b>吹洩試驗</b>：安全閥全開吹洩（手動提拉或升壓自然吹洩），記錄吹洩／回座壓力，偏差要求 ±5% 以內（依閥廠公差與鍋規）。</li>
+<li><b>防失靈</b>：減壓閥失靈（常開）時下游超壓——確認⑦安全閥／警報動作；失靈（常關）時下游供汽中斷——有旁通（⑥）應急。</li>
+<li>全部紀錄入<b>竣工報告＋O&amp;M 手冊</b>（安全閥試驗記錄表、減壓站設定表）。</li>
+</ol>
+</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>安全閥</summary>
+<ul>
+<li>□ 直裝蒸氣空間頂部、進口無轉角；□ 排洩管短直、不低於閥口徑、導至安全處；□ 出口無加裝閥；□ 設定鉛封、壓力表記號；□ 吹洩試驗紀錄（竣工＋每年）。</li>
+</ul></details>
+<details><summary>減壓站</summary>
+<ul>
+<li>□ 上游過濾＋下游閥＋前後壓力表；□ 取壓管自出口引、不結露；□ 旁通常關並標識；□ 設定加鎖；□ 低壓端安全保護（閥或警報）；□ 過熱型別核對。</li>
+</ul></details>
+<details><summary>常見故障快診</summary>
+<ul>
+<li><b>壓力 oscillation（hunting）</b>：導閥取壓管堵塞／結露、背壓不稳、設定過低→清取壓管、核背壓。</li>
+<li><b>出口超壓</b>：減壓閥卡開→查膜片／彈簧、下游安全閥動作紀錄。</li>
+<li><b>安全閥滴漏</b>：閥座磨損→研磨或換閥、查吹洩試驗。</li>
+</ul></details>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="05_凝結水回收_工法.html">← 凝結水回收</a><span class="sep">·</span><a href="07_給水與水質_工法.html">給水與水質 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜「壓力 oscillation／hunting」等術語依現場慣用混用，以型錄為準。</p>
+</div>
+</body>
+</html>

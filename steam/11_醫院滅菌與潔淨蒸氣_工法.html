@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>11 醫院滅菌與潔淨蒸氣｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 11 醫院滅菌與潔淨蒸氣</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="11_醫院滅菌與潔淨蒸氣_法規.html">📜 法規</a><a class="on" href="11_醫院滅菌與潔淨蒸氣_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#autoclave">autoclave 安裝工法</a><a href="#cssd">CSSD 單向動線</a><a href="#sec3">潔淨蒸氣端施工（與蒸氣系統銜接）</a><a href="#sec4">滅菌監控基準（施工後維持）</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>11 醫院滅菌與潔淨蒸氣｜工法</h1>
+
+<p style="color:var(--muted)">autoclave 安裝、CSSD 動線、潔淨蒸氣端、滅菌監控。蒸氣端管線（坡度、疏水、減壓）施工見 03／04／06 類；本頁為醫院端施工與驗收指引。</p>
+
+<h2 id="autoclave">autoclave 安裝工法</h2>
+<div class="card">
+<ol>
+<li><b>位置與承重</b>：依爐型尺寸定位；<b>地板荷重</b>（爐重＋水重＋操作空間）核結構；高壓型加<b>減振</b>；門操作動線 ≥900 mm。</li>
+<li><b>四接</b>：① <b>潔淨蒸氣</b>（壓力減至爐型要求、末端<b>卻水器＋排氣閥</b>）；② <b>給水</b>（軟水／純水）；③ <b>電源</b>（三相、接地、RCD 依電氣法）；④ <b>排水</b>（爐底凝水／廢液→水封排水管，<b>防回流</b>）。</li>
+<li><b>安全件</b>：<b>門聯鎖</b>（加壓時門不可開，硬線）、安全閥（06 類）、壓力表；加壓槽體＝壓力容器竣工＋定期檢查（法規頁）。</li>
+<li><b>排氣</b>：低溫排氣管導至<b>通風處</b>（非進氣口、非走廊端）；排氣管<b>防滴水回流</b>。</li>
+<li><b>滅菌監控端</b>：每鍋<b>自動記錄</b>（溫度-時間-壓力曲線）＋化學指示（每鍋）＋<b>BI 每週</b>＋預真空型<b>B-D 每日第一鍋</b>（09 類儀控接線）。</li>
+</ol>
+</div>
+
+<h2 id="cssd">CSSD 單向動線</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="170" viewBox="0 0 1000 170" role="img" aria-label="CSSD 單向動線">
+<defs><marker id="cs" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#bc8cff"/></marker></defs>
+<g font-size="12.5" text-anchor="middle">
+<rect x="15" y="55" width="150" height="56" rx="8" fill="#161b22" stroke="#f85149"/><text x="90" y="77" fill="#e6edf3">收檢（污）</text><text x="90" y="95" fill="#8b949e" font-size="11">接收→分類</text>
+<rect x="185" y="55" width="150" height="56" rx="8" fill="#161b22" stroke="#d29922"/><text x="260" y="77" fill="#e6edf3">清洗消毒</text><text x="260" y="95" fill="#8b949e" font-size="11">超音波／高壓噴淋</text>
+<rect x="355" y="55" width="150" height="56" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="430" y="77" fill="#e6edf3">包裝</text><text x="430" y="95" fill="#8b949e" font-size="11">組裝→包裝→標識</text>
+<rect x="525" y="55" width="150" height="56" rx="8" fill="#12161d" stroke="#3fb950" stroke-width="2"/><text x="600" y="77" fill="#3fb950" font-weight="bold">滅菌（autoclave）</text><text x="600" y="95" fill="#8b949e" font-size="11">BI／B-D 監控</text>
+<rect x="695" y="55" width="150" height="56" rx="8" fill="#161b22" stroke="#bc8cff"/><text x="770" y="77" fill="#e6edf3">無菌貯存</text><text x="770" y="95" fill="#8b949e" font-size="11">≤24℃ RH≤70% FIFO</text>
+<rect x="865" y="55" width="120" height="56" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="925" y="77" fill="#e6edf3">分發</text><text x="925" y="95" fill="#8b949e" font-size="11">送各單位</text>
+<line x1="165" y1="83" x2="183" y2="83" stroke="#bc8cff" stroke-width="2" marker-end="url(#cs)"/>
+<line x1="335" y1="83" x2="353" y2="83" stroke="#bc8cff" stroke-width="2" marker-end="url(#cs)"/>
+<line x1="505" y1="83" x2="523" y2="83" stroke="#bc8cff" stroke-width="2" marker-end="url(#cs)"/>
+<line x1="675" y1="83" x2="693" y2="83" stroke="#bc8cff" stroke-width="2" marker-end="url(#cs)"/>
+<line x1="845" y1="83" x2="863" y2="83" stroke="#bc8cff" stroke-width="2" marker-end="url(#cs)"/>
+<text x="500" y="140" fill="#8b949e" font-size="12">動線<b>單向不回流</b>：污區→清區→無菌區，人員與物品分道；貯存區門朝向淨區。</text>
+</g>
+</svg>
+</div>
+
+<h2 id="sec3">潔淨蒸氣端施工（與蒸氣系統銜接）</h2>
+<div class="card">
+<ul>
+<li>滅菌鍋供汽側設<b>減壓站</b>（06 類），低壓端壓力穩定（爐型要求壓力的 ±10% 級）。</li>
+<li>爐前管線<b>末端卻水器</b>（04 類）＋頂端<b>排氣閥</b>：蒸汽乾度影響滅菌效果（濕蒸汽＝升溫慢）。</li>
+<li>管線<b>保溫外裝</b>（10 類）：走廊段<b>防燙警示</b>；管線穿牆<b>防火封堵</b>（03 類做法）。</li>
+<li>排水：爐底排水<b>水封管</b>（防排氣逆流）；凝結水回 05 類回收系統（或醫院端獨立排放，依設計）。</li>
+</ul>
+</div>
+
+<h2 id="sec4">滅菌監控基準（施工後維持）</h2>
+<div class="card">
+<table>
+<tr><th>監控</th><th>頻率</th><th>要求</th></tr>
+<tr><td>機械（每鍋記錄：T／P／t 曲線）</td><td>每鍋</td><td>達滅菌參數（依爐型：121℃／134℃ 級）</td></tr>
+<tr><td>化學指示（鍋內指示卡）</td><td>每鍋</td><td>變色合格</td></tr>
+<tr><td>B-D 測試（預真空型抽真空）</td><td><b>每日第一鍋前</b></td><td>134℃ 3.5 min、變色 ≤4 min（依指引）</td></tr>
+<tr><td>生物指示（BI）</td><td><b>每週</b>（植入性醫材每鍋）</td><td>無生長＝通過；陽性→停用流程</td></tr>
+<tr><td>貯存</td><td>常規</td><td>≤24℃、RH≤70%、離地 20–25 cm、FIFO、包材無損</td></tr>
+</table>
+</div>
+
+<div class="co d"><b>BI 陽性標準流程</b>：該鍋物品<b>全部回爐重滅</b>→設備<b>停用</b>→查明（裝載／真空／排氣／門封）→<b>連續 3 次空鍋 BI 通過</b>→回復使用；全程紀錄（品保＋感管＋設備）。</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>安裝</summary>
+<ul>
+<li>□ 承重與減振；□ 四接（汽／水／電／排）完整；□ 門聯鎖＋安全閥＋壓力表；□ 排水水封。</li>
+<li>□ 電氣接地／RCD（電氣法）；□ 壓力容器竣工檢查排程（法規頁）。</li>
+</ul></details>
+<details><summary>蒸氣端</summary>
+<ul>
+<li>□ 減壓站（06 類）＋末端卻水＋排氣閥；□ 保溫防燙；□ 穿牆封堵；□ 排水回流保護。</li>
+</ul></details>
+<details><summary>驗收</summary>
+<ul>
+<li>□ B-D＋BI 試滅（竣工）；□ 每鍋自動記錄功能；□ 操作人員訓練（SOP）；□ O&amp;M 文件（含 BI 陽性流程）。</li>
+</ul></details>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="10_保溫與外裝_工法.html">← 保溫與外裝</a><span class="sep">·</span><a href="12_法規總表.html">12 法規總表 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜滅菌參數以藥監分級與原廠 SOP 為準。</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>05 凝結水回收｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 05 凝結水回收</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="05_凝結水回收_法規.html">📜 法規</a><a class="on" href="05_凝結水回收_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">開式 vs 閉式架構</a><a href="#sec2">閃蒸汽量速算</a><a href="#sec3">施工工法要點</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#faq">常見問題快診</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>05 凝結水回收｜工法</h1>
+
+<p style="color:var(--muted)">開式 vs 閉式兩種回收架構、閃蒸汽、回收泵與水質回用。參數引 GB/T 22654 與 Spirax Sarco 實務。</p>
+
+<h2 id="sec1">開式 vs 閉式架構</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-label="凝結水回收開閉式對照">
+<defs><marker id="ag" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3fb950"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<text x="250" y="24" fill="#3fb950" font-size="14" font-weight="bold">開式回收（常壓）</text>
+<rect x="20" y="50" width="130" height="52" rx="8" fill="#161b22" stroke="#3fb950"/><text x="85" y="72" fill="#e6edf3">各處卻水器</text><text x="85" y="90" fill="#8b949e" font-size="11">凝水排出</text>
+<line x1="150" y1="76" x2="220" y2="76" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="220" y="50" width="170" height="52" rx="8" fill="#161b22" stroke="#3fb950"/><text x="305" y="72" fill="#e6edf3">凝水主管（坡≥0.5%）</text><text x="305" y="90" fill="#8b949e" font-size="11">止回閥防回流</text>
+<line x1="390" y1="76" x2="450" y2="76" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="450" y="50" width="180" height="52" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="540" y="72" fill="#e6edf3">開式凝水缸</text><text x="540" y="90" fill="#8b949e" font-size="11">閃蒸汽直排（或導引）</text>
+<line x1="630" y1="76" x2="700" y2="76" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="700" y="50" width="150" height="52" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="775" y="72" fill="#e6edf3">回收泵</text><text x="775" y="90" fill="#8b949e" font-size="11">入口靜壓≥0.5m</text>
+<line x1="850" y1="76" x2="910" y2="76" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="910" y="50" width="80" height="52" rx="8" fill="#12161d" stroke="#bc8cff"/><text x="950" y="72" fill="#bc8cff" font-size="12">除氧槽</text><text x="950" y="90" fill="#8b949e" font-size="10">回鍋爐</text>
+
+<text x="250" y="180" fill="#3fb950" font-size="14" font-weight="bold">閉式回收（加壓）</text>
+<rect x="20" y="205" width="130" height="52" rx="8" fill="#161b22" stroke="#3fb950"/><text x="85" y="227" fill="#e6edf3">各處卻水器</text><text x="85" y="245" fill="#8b949e" font-size="11">耐背壓選型</text>
+<line x1="150" y1="231" x2="220" y2="231" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="220" y="205" width="170" height="52" rx="8" fill="#161b22" stroke="#3fb950"/><text x="305" y="227" fill="#e6edf3">加壓凝水主管</text><text x="305" y="245" fill="#8b949e" font-size="11">止回＋坡向槽</text>
+<line x1="390" y1="231" x2="450" y2="231" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="450" y="205" width="180" height="52" rx="8" fill="#161b22" stroke="#d29922"/><text x="540" y="227" fill="#e6edf3">加壓凝水回收槽</text><text x="540" y="245" fill="#8b949e" font-size="11">0.2–0.5MPa＋安全閥</text>
+<line x1="630" y1="231" x2="700" y2="231" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="700" y="205" width="150" height="52" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="775" y="227" fill="#e6edf3">閃蒸汽槽</text><text x="775" y="245" fill="#8b949e" font-size="11">回收閃蒸汽→低壓用汽</text>
+<line x1="850" y1="231" x2="910" y2="231" stroke="#3fb950" stroke-width="2" marker-end="url(#ag)"/>
+<rect x="910" y="205" width="80" height="52" rx="8" fill="#12161d" stroke="#bc8cff"/><text x="950" y="227" fill="#bc8cff" font-size="12">除氧槽</text><text x="950" y="245" fill="#8b949e" font-size="10">回鍋爐</text>
+
+<text x="500" y="315" fill="#8b949e" font-size="12">開式：簡單、便宜、低壓系統適用；閃蒸汽直排＝熱量損失。閉式：多回收一份閃蒸汽熱、水溫低（可進鍋爐處理）、但加壓槽＝壓力容器義務（見法規頁）。</text>
+</g>
+</svg>
+</div>
+
+<h2 id="sec2">閃蒸汽量速算</h2>
+<div class="card">
+<p>高壓凝水放低至常壓時，一部分水「閃蒸」成蒸汽（<b>5–15%</b>，壓力差越大比例越高：約 10 bar 系統常壓閃蒸 ≈15%）。閉式系統把這部分閃蒸汽導至<b>低壓用汽端</b>或閃蒸汽槽回收，是閉式比開式多出的節能效益。M&amp;V 量測時把閃蒸汽熱值計入回收熱量。</p>
+</div>
+
+<h2 id="sec3">施工工法要點</h2>
+<div class="card">
+<ol>
+<li><b>凝水主管</b>：坡度 ≥0.5%（1/200）<b>坡向凝水缸</b>；各支線入幹前設<b>止回閥</b>（防回流）；管徑依凝水流量（流速 1–2 m/s）。</li>
+<li><b>卻水器背壓</b>：閉式系統卻水器後背壓＝槽內壓力＋管阻；選型時核背壓率（機械型 ≤80%）；背壓過高→換高背壓型或加大管徑／降槽壓。</li>
+<li><b>凝水缸</b>：開式缸加蓋（減閃蒸汽直排損失與衛生）、溢流口、通風；加壓槽（閉式）：<b>安全閥＋壓力表＋高低水位警報＋人孔</b>，依壓力容器義務申報（法規頁）。</li>
+<li><b>閃蒸汽槽</b>：進汽口（來自加壓凝水閃蒸）設<b>疏水＋排氣</b>；出汽口接低壓蒸氣管（止回＋閥）；槽本身加壓時同壓力容器義務。</li>
+<li><b>回收泵</b>：入口<b>靜壓 ≥0.5 m</b>（防氣蝕、GB/T 22654）；泵加減振、可拆檢；電控加液位聯鎖（低低水位停泵）；出口止回＋閥。</li>
+<li><b>回用端</b>：凝水回除氧槽／給水處理；<b>軟化或純化</b>（防鍋爐水垢）；凝水溫度記錄（能源紀錄）。</li>
+<li><b>防凍</b>：室外凝水管加<b>伴熱或保溫</b>（10 類）；開式缸室外者設防凍（排空、伴熱）。</li>
+</ol>
+</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>管路與坡度</summary>
+<ul>
+<li>□ 凝水主管坡度 ≥0.5% 向缸（保溫前複測，同 03 類做法）。</li>
+<li>□ 支線止回閥方向正確；無「兩條支線互相倒流」。</li>
+<li>□ 卻水器選型背壓率核過（閉式尤其）。</li>
+</ul></details>
+<details><summary>槽與泵</summary>
+<ul>
+<li>□ 加壓槽：安全閥（≤最高使用壓力吹洩、06 類）、壓力表（刻度標示最高使用壓力）、高低水位、人孔；<b>壓力容器竣工／定期檢查排程</b>。</li>
+<li>□ 開式缸：蓋、溢流、通風；閃蒸汽導引（不排向人行／進氣口）。</li>
+<li>□ 回收泵：NPSH 核過、液位聯鎖、減振；泵壞不影響主蒸汽系統（獨立回水）。</li>
+</ul></details>
+<details><summary>水質與節能</summary>
+<ul>
+<li>□ 凝水入鍋爐前軟化／處理（水垢＝換熱效率下降＋管壁超溫）。</li>
+<li>□ 流量計（凝水回收率量測）＋溫度計 → M&amp;V 紀錄。</li>
+</ul></details>
+</div>
+
+<h2 id="faq">常見問題快診</h2>
+<div class="card">
+<table>
+<tr><th>症狀</th><th>原因</th><th>處理</th></tr>
+<tr><td>卻水器排水不穩、間歇卡住</td><td>閉式背壓過高、卻水器背壓率超</td><td>核背壓、換型或改管路</td></tr>
+<tr><td>回收泵氣蝕、噪音</td><td>入口靜壓不足、凝水過熱閃蒸</td><td>加大入口靜壓（缸位降／管粗）、入口加冷卻段</td></tr>
+<tr><td>開式缸冒大量蒸汽</td><td>正常閃蒸＋高壓凝水進常壓缸</td><td>導引閃蒸汽至低壓用汽（節能）或改閉式</td></tr>
+<tr><td>鍋爐水垢增多</td><td>凝水未軟化直接回爐</td><td>軟化／純化流程、水質紀錄（07 類）</td></tr>
+</table>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="04_疏水閥_工法.html">← 疏水閥</a><span class="sep">·</span><a href="06_安全與減壓設備_工法.html">安全與減壓設備 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29</p>
+</div>
+</body>
+</html>

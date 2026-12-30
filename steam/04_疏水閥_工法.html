@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>04 疏水閥（卻水器）｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 04 疏水閥</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="04_疏水閥_法規.html">📜 法規</a><a class="on" href="04_疏水閥_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">三大類型對照</a><a href="#sec2">選型五步</a><a href="#sec3">卻水器組（安裝序列）</a><a href="#sec4">安裝工法要點</a><a href="#sec5">在役檢測（避免「全開漏汽」隱性浪費）</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>04 疏水閥（卻水器）｜工法</h1>
+
+<p style="color:var(--muted)">選型三原則→卻水器組配置→安裝方向→檢測。標準參數引 GB/T 12247、GB/T 22654 與 Spirax Sarco 實務。</p>
+
+<h2 id="sec1">三大類型對照</h2>
+<div class="card">
+<table>
+<tr><th>類型</th><th>作動原理</th><th>過冷度</th><th>最大背壓率</th><th>排空氣</th><th>適用</th><th>限制</th></tr>
+<tr><td><b>機械型</b><br>倒吊桶／自由浮球／浮筒</td><td>凝結水與蒸氣<b>密度差</b>浮力</td><td>≈0℃（排飽和水）</td><td>80–85%</td><td>部分（倒吊桶可排少量）</td><td>主管大量排水、換熱設備、<b>要求最快加熱且不積水</b></td><td>怕水鎚、怕污垢；浮球式大排量、抗垢差</td></tr>
+<tr><td><b>熱靜力型</b><br>膜盒／波纹管／雙金屬</td><td><b>溫差</b>使感溫元件變形</td><td>15–40℃</td><td>70–80%</td><td>佳</td><td>伴熱管、小型設備、低溫伴熱、<b>可容許閥前存水利用顯熱</b></td><td>抗水鎚、抗污垢差；雙金屬有疲勞須調整；過冷度大</td></tr>
+<tr><td><b>熱動力型</b><br>圓盤式／脈沖式</td><td>蒸汽／凝結水<b>動壓差</b>（相變）</td><td>8–15℃</td><td>≈50%</td><td>有限</td><td><b>過熱蒸氣、高壓</b>管線、乾燥機、小排量、耐水鎚</td><td>背壓率低、工作有噪音、閥片壽命短、蒸氣浪費較大</td></tr>
+</table>
+<p style="color:var(--muted);font-size:13px">「卻水器」與「疏水閥」是同一東西：台灣現場稱「卻水器」、型錄稱「蒸汽疏水閥」（steam trap）。選型先定工作條件（壓力、排量、背壓、是否排氣），再定型——<b>不要只看通徑</b>。</p>
+</div>
+
+<h2 id="sec2">選型五步</h2>
+<div class="card">
+<ol>
+<li><b>算凝結水負荷</b>：管路沿程凝結（依管徑、長度、環境溫度、負荷率查 Spirax 表）＋設備換熱量換算（凝結水量＝換熱量 ÷ 潛熱，潛熱隨壓力下降：1 bar 約 530 kcal/kg、10 bar 約 480 kcal/kg、30 bar 約 410 kcal/kg）。</li>
+<li><b>乘安全係數</b>：1.5–3×（高負荷／高背壓取高值）。</li>
+<li><b>定背壓</b>：凝水管背壓、泵背壓；背壓率＝背壓 ÷ 工作壓力（機械型 80% 上限、圓盤 50% 上限）。</li>
+<li><b>選型</b>：主管低點大排水→倒吊桶；伴熱／小設備→膜盒或雙金屬；高壓過熱→圓盤；不許積水（乾度要求高，如醫院滅菌）→機械型（過冷度 0）。</li>
+<li><b>核通徑與接口</b>：DN 常比管路小 1–2 號（排量決定的前提下）；接口螺紋／法蘭、溫度壓力等級。</li>
+</ol>
+</div>
+
+<h2 id="sec3">卻水器組（安裝序列）</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="130" viewBox="0 0 1000 130" role="img" aria-label="卻水器組配置">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#58a6ff"/></marker></defs>
+<g font-size="12" text-anchor="middle">
+<rect x="10" y="40" width="130" height="50" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="75" y="62" fill="#e6edf3">① 截止閥</text><text x="75" y="80" fill="#8b949e" font-size="10">關閥檢修</text>
+<rect x="160" y="40" width="130" height="50" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="225" y="62" fill="#e6edf3">② 過濾器</text><text x="225" y="80" fill="#8b949e" font-size="10">Y型全通徑・定期清</text>
+<rect x="310" y="40" width="130" height="50" rx="8" fill="#161b22" stroke="#3fb950"/><text x="375" y="62" fill="#e6edf3">③ 卻水器</text><text x="375" y="80" fill="#8b949e" font-size="10">本體（流向箭頭）</text>
+<rect x="460" y="40" width="130" height="50" rx="8" fill="#161b22" stroke="#d29922"/><text x="525" y="62" fill="#e6edf3">④ 止回閥</text><text x="525" y="80" fill="#8b949e" font-size="10">防凝水倒流</text>
+<rect x="610" y="40" width="130" height="50" rx="8" fill="#161b22" stroke="#58a6ff"/><text x="675" y="62" fill="#e6edf3">⑤ 截止閥</text><text x="675" y="80" fill="#8b949e" font-size="10">後端檢修</text>
+<rect x="760" y="40" width="210" height="50" rx="8" fill="#12161d" stroke="#bc8cff"/><text x="865" y="62" fill="#bc8cff">旁通管（僅調試用）</text><text x="865" y="80" fill="#8b949e" font-size="10">常態關閉・標識</text>
+<line x1="140" y1="65" x2="158" y2="65" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="290" y1="65" x2="308" y2="65" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="440" y1="65" x2="458" y2="65" stroke="#58a6ff" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="590" y1="65" x2="608" y2="65" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="740" y1="65" x2="758" y2="65" stroke="#58a6ff" stroke-width="2" marker-end="url(#ar)"/>
+<text x="500" y="115" fill="#8b949e">凝水側（④後）接凝水管→坡向凝水箱／回收泵（坡度 ≥0.5%）；凝水管接止回防止回流。</text>
+</g>
+</svg>
+</div>
+
+<h2 id="sec4">安裝工法要點</h2>
+<div class="card">
+<ol>
+<li><b>安裝位置</b>：管路<b>低點</b>、末端、升管前（頂端另加排氣閥）、減壓閥後、用汽設備出口；每台設備<b>獨立設閥</b>（不可多台共用）。</li>
+<li><b>方向與朝向</b>：依型別——倒吊桶<b>水平</b>、圓盤<b>水平</b>（脈沖水平、蓋朝上）、自由浮球<b>水平</b>（室外需防凍）、雙金屬<b>水平或直立皆可</b>、膜盒<b>任意方向</b>。本體<b>流向箭頭</b>必須與凝水流向一致，裝反＝失效。</li>
+<li><b>前置過濾</b>：與管路<b>同通徑</b> Y 型過濾器（Spirax 明確：集污罐不替代）；裝在<b>易清理</b>處，列入保養週期。</li>
+<li><b>止回閥</b>：凝水回收管路背壓高／有泵時，卻水器後加止回防倒流；止回方向正確（沿凝水流向）。</li>
+<li><b>安裝前</b>：吹掃管路（焊渣、砂、油）；安裝後<b>逐組動作試驗</b>——通蒸氣觀察開閉節律，<b>動作壓力與設計偏差 ≤10%</b>；紀錄入竣工報告。</li>
+<li><b>檢修空間</b>：卻水器是耗材（1–3 年更換），前後閥留拆換空間，保溫<b>不包動作部件與銘牌</b>（10 類）。</li>
+</ol>
+</div>
+
+<h2 id="sec5">在役檢測（避免「全開漏汽」隱性浪費）</h2>
+<div class="card">
+<table>
+<tr><th>方法</th><th>做法</th><th>適用</th></tr>
+<tr><td>目視／聽診</td><td>全開漏汽＝連續嘶嘶；全閉失靈＝設備積水出力降</td><td>每日巡檢</td></tr>
+<tr><td>紅外線測溫</td><td>卻水器出口管壁溫度 vs 正常凝結水溫度；出口「不熱」＝未排水</td><td>定點比對</td></tr>
+<tr><td>超音波／聽診棒</td><td>間歇排水＝周期「咕、咕」聲；無聲＝可能全閉</td><td>噪聲低環境</td></tr>
+<tr><td>動作試驗（拆檢）</td><td>冷態通蒸汽觀測、熱態熱像</td><td>定期（1–3 年）與異常時</td></tr>
+</table>
+</div>
+
+<div class="co d"><b>水鎚高發三處</b>：① 卻水器全閉失靈→設備內積水；② 主管反坡＋低點沒疏水→積水被推撞彎頭；③ 暖管太急。三者同時處理才斷根。</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>選型</summary>
+<ul>
+<li>□ 排量計算含安全係數 1.5–3×；背壓率不超型別上限（機械 80%、圓盤 50%）。</li>
+<li>□ 高乾度要求（醫院滅菌、乾燥機）選機械型＋設備頂端另加<b>排氣閥</b>。</li>
+<li>□ 高背壓回收管路：選背壓率高的機械型，或調整凝水箱水位差。</li>
+</ul></details>
+<details><summary>安裝</summary>
+<ul>
+<li>□ 流向箭頭正確；水平型未斜裝；室外防凍。</li>
+<li>□ 前置過濾器同通徑、可清理、位置好到。</li>
+<li>□ 卻水器後止回方向正確；旁通管常態關閉＋標示「僅調試」。</li>
+<li>□ 低點、末端、升管前、減壓站後、設備出口全數到位（對照 03 類疏水點清單）。</li>
+</ul></details>
+<details><summary>竣工與保養</summary>
+<ul>□ 逐組動作試驗紀錄（偏差 ≤10%）；□ 過濾器清潔列入保養週期；□ 卻水器列入備品（同型號 10%）；□ 檢測方法與頻率寫進 O&amp;M 文件。
+</ul></details>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="03_蒸氣主管路_工法.html">← 蒸氣主管路</a><span class="sep">·</span><a href="05_凝結水回收_工法.html">凝結水回收 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜參數為工程參考值（GB/T 12247、GB/T 22654、Spirax Sarco），以型錄與設計為準。</p>
+</div>
+</body>
+</html>

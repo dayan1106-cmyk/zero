@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03 蒸氣主管路｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 03 蒸氣主管路</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="03_蒸氣主管路_法規.html">📜 法規</a><a class="on" href="03_蒸氣主管路_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">主管配置示意圖（坡度＋疏水點＋升管）</a><a href="#sec2">施工工法步驟</a><a href="#sec3">支吊架速查</a><a href="#checklist">⚠️應注意項目（Checklist）</a><a href="#faq">常見問題快診</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>03 蒸氣主管路｜工法</h1>
+
+<p style="color:var(--muted)">蒸氣主管／支管施工工法：坡度、疏水點、支吊架、熱補償、試壓、暖管。疏水閥細項見 <a href="04_疏水閥_工法.html">04 類</a>。</p>
+
+<h2 id="sec1">主管配置示意圖（坡度＋疏水點＋升管）</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="蒸氣主管配置示意">
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#58a6ff"/></marker></defs>
+<!-- 鍋爐 -->
+<rect x="20" y="150" width="110" height="90" rx="10" fill="#161b22" stroke="#58a6ff"/>
+<text x="75" y="190" text-anchor="middle" fill="#e6edf3" font-size="14" font-weight="bold">鍋爐</text>
+<text x="75" y="210" text-anchor="middle" fill="#8b949e" font-size="11">出口排氣閥</text>
+<!-- 主管：先升後平（向上出、水平順坡） -->
+<line x1="130" y1="170" x2="150" y2="90" stroke="#58a6ff" stroke-width="5"/>
+<line x1="150" y1="90" x2="640" y2="105" stroke="#58a6ff" stroke-width="5"/>
+<text x="390" y="78" text-anchor="middle" fill="#8b949e" font-size="12">主管：向低點（右側疏水點）微斜下 0.3–1%</text>
+<!-- 疏水點 -->
+<g>
+<rect x="300" y="106" width="46" height="34" rx="6" fill="#12161d" stroke="#3fb950"/>
+<text x="323" y="122" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="bold">疏水點</text>
+<text x="323" y="135" text-anchor="middle" fill="#8b949e" font-size="9">低點・30~50m</text>
+<line x1="323" y1="140" x2="323" y2="175" stroke="#3fb950" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="300" y="178" width="46" height="26" rx="5" fill="#12161d" stroke="#3fb950"/><text x="323" y="195" text-anchor="middle" fill="#8b949e" font-size="9">卻水器組</text>
+<rect x="560" y="112" width="46" height="34" rx="6" fill="#12161d" stroke="#3fb950"/>
+<text x="583" y="128" text-anchor="middle" fill="#3fb950" font-size="11" font-weight="bold">疏水點</text>
+<line x1="583" y1="146" x2="583" y2="175" stroke="#3fb950" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="560" y="178" width="46" height="26" rx="5" fill="#12161d" stroke="#3fb950"/><text x="583" y="195" text-anchor="middle" fill="#8b949e" font-size="9">卻水器組</text>
+</g>
+<!-- 末端排水 -->
+<line x1="640" y1="105" x2="700" y2="115" stroke="#58a6ff" stroke-width="5"/>
+<rect x="700" y="98" width="90" height="36" rx="6" fill="#12161d" stroke="#d29922"/>
+<text x="745" y="114" text-anchor="middle" fill="#d29922" font-size="11" font-weight="bold">末端排水</text>
+<text x="745" y="128" text-anchor="middle" fill="#8b949e" font-size="9">排氣＋排凝</text>
+<!-- 升管 -->
+<line x1="800" y1="100" x2="800" y2="60" stroke="#58a6ff" stroke-width="5"/>
+<line x1="800" y1="60" x2="960" y2="60" stroke="#58a6ff" stroke-width="4"/>
+<text x="880" y="48" text-anchor="middle" fill="#8b949e" font-size="11">升管前必設疏水＋升管頂排氣閥</text>
+<line x1="960" y1="60" x2="960" y2="200" stroke="#58a6ff" stroke-width="4"/>
+<text x="965" y="140" fill="#8b949e" font-size="11" transform="rotate(90 965 140)">立管（坡向疏水）</text>
+<!-- 注釋 -->
+<text x="20" y="270" fill="#8b949e" font-size="12">圖例：藍＝蒸氣管　綠＝凝水／卻水器　黃＝末端。疏水點間距 30~50 m，低點必設；升管頂設排氣閥；主管末端設排氣＋排水。</text>
+</svg>
+</div>
+
+<h2 id="sec2">施工工法步驟</h2>
+<div class="card">
+<ol>
+<li><b>放線與坡度確認</b>：依圖說定管中線、標高；<b>坡度 0.3–1%（1/300–1/100）向疏水點</b>（水平管段），立管坡向排水點；<b>嚴禁反坡</b>。放線後用水平儀／雷射水平逐 10 m 校核，誤差 ±0.05% 內；坡度在<b>保溫前</b>做最終全線複測（避讓改標高最常見的出錯點）。</li>
+<li><b>支吊架</b>：
+  <ul>
+  <li><b>固定支架</b>：兩固定點間一段管，承擔熱脹縮推力→錨固與焊缝要算得滿；固定點位置依熱脹計算（通常兩端＋轉彎處）。</li>
+  <li><b>導向支架</b>：限制橫向、放行方向；<b>單側間隙 2–3 mm</b>（過大失導向、過小卡阻）。</li>
+  <li><b>滑動支架</b>：承載＋軸向滑動；滑面塗 <b>MoS₂</b> 潤滑，墊耐溫墊板（石棉 rubber / PTFE），<b>冷緊量＝熱位移的 50%</b> 預置。</li>
+  <li>支吊架間距依管徑與標準表（ASME B31.1 / GB 50235）；位置偏差 ≤10 mm、標高 ±5 mm。</li>
+  </ul></li>
+<li><b>熱補償</b>：直線段 &gt; 計算容許長度→設<b>膨脹環／方形補償器／波纹管補償器</b>；方形補償器<b>預拉伸 50% 設計補償量</b>；補償器兩側必配固定＋導向支架。<b>補償器不得被保溫層裹死</b>。</li>
+<li><b>管體與閥件</b>：碳鋼管（ASTM A106/A53）；<b>閥件蒸氣側用耐溫密封（FKM、金屬墊）</b>；閥門朝向：閥桿向上或向旁（不可朝下）；<b>起彎點、支吊架邊緣 50 mm 內嚴禁焊支管</b>（GB 50235）；焊縫與支管距離留檢測空間。</li>
+<li><b>疏水與排氣</b>：每 <b>30–50 m</b> 與<b>低點、末端、升管前、減壓站後、用汽設備入口前</b>設疏水點（卻水器組見 04 類）；<b>升管頂排氣閥</b>；主管末端排氣＋排水閥；返彎、過門、低窪處排氣／排水（防「系統不熱」）。</li>
+<li><b>貫穿處理</b>：貫穿防火牆／樓板處加<b>防火套管＋不燃封堵</b>；穿樓板处管路留檢修空間（套管不塞死）。</li>
+<li><b>水壓試驗</b>：試驗壓力＝<b>1.5× 設計壓力（且 ≥0.6 MPa）</b>，常溫清水；升壓分段，<b>保壓 10 min 無洩漏、壓降 ≤0.05 MPa 為合格</b>（GB 參考；以設計文件為準）；試驗後吹掃（排淨雜物、水垢）→氣密／蒸氣試壓（依設計）。</li>
+<li><b>暖管與試運轉</b>：開小閥慢放汽<b>暖管（≤50℃/h、避免水鎚）</b>；暖管時<b>逐段開疏水</b>、巡管聽水聲；熱態後檢查支架位移（與冷態記錄比，偏差 ±10% 內）、法蘭再緊固 1 輪。</li>
+</ol>
+</div>
+
+<h2 id="sec3">支吊架速查</h2>
+<div class="card">
+<table>
+<tr><th>支架型</th><th>功能</th><th>施工參數</th><th>驗收</th></tr>
+<tr><td>固定支架</td><td>吸收熱脹縮推力、定位管段</td><td>錨固計算、滿焊；不得有咬邊／氣孔</td><td>熱態無位移、無變形</td></tr>
+<tr><td>導向支架</td><td>限制橫向、放行向</td><td>單側間隙 2–3 mm</td><td>熱態單側 ≥1 mm、無卡阻異音</td></tr>
+<tr><td>滑動支架</td><td>承重＋滑動</td><td>滑面 MoS₂、耐溫墊板；冷緊 50%</td><td>冷態/熱態兩度複測位移 ±10%</td></tr>
+<tr><td>保溫托架</td><td>保溫後承載</td><td>寬度 ≥ 保溫層厚；與管間耐熱墊</td><td>保溫層無下陷</td></tr>
+</table>
+<p style="color:var(--muted);font-size:13px">熱態複測條件：暖管至工作溫度、穩定運行 ≥2 h 後；若某段位移偏小→支架卡阻（保溫托座頂死）；方向相反→固定點設置錯誤，需重算。</p>
+</div>
+
+<h2 id="checklist">應注意項目（Checklist）</h2>
+<div class="card">
+<details open><summary>坡度與疏水</summary>
+<ul>
+<li>□ 全線坡度向疏水點，<b>無反坡</b>（保溫前最終複測，含避讓改標高段）。</li>
+<li>□ 疏水點间距 30–50 m；低點、末端、升管前、減壓站後、設備入口前都有疏水。</li>
+<li>□ 低點疏水不可用「啟動疏水（開關閥）取代永久卻水器組」——啟動疏水僅暖管用，正常運轉仍靠卻水器。</li>
+</ul></details>
+<details><summary>材質與閥件</summary>
+<ul>
+<li>□ 蒸氣側密封件耐溫（FKM／金屬墊），不用普通橡膠。</li>
+<li>□ 閥桿向上／向旁；減壓站閥件配置見 06 類。</li>
+<li>□ 焊縫距離起彎點、支吊架 &gt; 50 mm。</li>
+<li>□ 管材質證明（Mill Cert）歸檔，異種金屬接合注意（碳鋼接不鏽時加過渡管件）。</li>
+</ul></details>
+<details><summary>水鎚防範（蒸氣系統第一大害）</summary>
+<ul>
+<li>□ 坡度＋疏水點＋暖管速率三者同時到位；快速全開主閥＝水鎚。</li>
+<li>□ 升管頂、返彎、末端都有排氣閥；返彎、過門有低點排水。</li>
+<li>□ 用汽端疏水失效→積水被高速蒸氣推撞（水鎚），定期檢測卻水器（04 類）。</li>
+</ul></details>
+<details><summary>試驗與驗收</summary>
+<ul>
+<li>□ 水壓 1.5× 設計（≥0.6 MPa）、保壓 10 min、壓降 ≤0.05 MPa；紀錄表簽章。</li>
+<li>□ 吹掃紀錄（排淨焊渣、砂、油）；試汽無洩漏、支架無異常位移。</li>
+<li>□ 貫穿防火構造處封堵完成且可開封檢修。</li>
+</ul></details>
+</div>
+
+<h2 id="faq">常見問題快診</h2>
+<div class="card">
+<table>
+<tr><th>症狀</th><th>原因</th><th>處理</th></tr>
+<tr><td>管路「哐哐」水鎚</td><td>疏水不暢（反坡／疏水閥壞）／暖管太快</td><td>查坡度與卻水器（04 類）、放慢暖管、加排氣點</td></tr>
+<tr><td>遠端不熱</td><td>系統有空氣（排氣閥缺／壞）、主管反坡積水</td><td>補排氣閥、修正坡度、低點排水</td></tr>
+<tr><td>法蘭熱態洩漏</td><td>冷態沒預緊熱伸餘量、密封墊超溫</td><td>熱態再緊固（對角分輪）、換耐溫墊</td></tr>
+<tr><td>補償器外側洩漏</td><td>補償器被保溫壓死、位移超設計</td><td>重核固定點位置、拆保溫檢查位移方向</td></tr>
+</table>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="02_鍋爐本體安裝_工法.html">← 鍋爐本體安裝</a><span class="sep">·</span><a href="04_疏水閥_工法.html">疏水閥 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜坡度／支架參數為工程參考值，以設計圖說與合約為準。</p>
+</div>
+</body>
+</html>

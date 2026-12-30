@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01 鍋爐房與防火｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 01 鍋爐房與防火</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="01_鍋爐房與防火_法規.html">📜 法規</a><a class="on" href="01_鍋爐房與防火_工法.html">🔧 工法</a></span>
+
+<div class="toc"><a href="#sec1">鍋爐房功能分區圖</a><a href="#sec2">施工工法步驟</a><a href="#params">📊 關鍵參數</a><a href="#checklist">⚠️應注意項目</a><a href="#sec4">驗收重點</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+
+<div class="wrap">
+
+<h1>01 鍋爐房與防火｜工法</h1>
+
+<p style="color:var(--muted)">鍋爐房（含燃油儲藏區）施工工法：佈局、防火分區、通風、消防、地面排水。法源對照見 <a href="01_鍋爐房與防火_法規.html">法規頁</a>。</p>
+
+<h2 id="sec1">鍋爐房功能分區圖</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="980" height="300" viewBox="0 0 980 300" role="img" aria-label="鍋爐房功能分區">
+<defs>
+<marker id="ar" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#58a6ff"/></marker>
+</defs>
+<!-- 外框：鍋爐房 -->
+<rect x="20" y="20" width="620" height="260" rx="8" fill="#12161d" stroke="#f85149" stroke-width="2"/>
+<text x="40" y="48" fill="#f85149" font-size="14" font-weight="bold">鍋爐房（防火分間、甲種防火門）</text>
+<!-- 鍋爐區 -->
+<rect x="50" y="80" width="180" height="170" rx="8" fill="#161b22" stroke="#58a6ff"/>
+<text x="140" y="105" text-anchor="middle" fill="#e6edf3" font-size="13" font-weight="bold">鍋爐區</text>
+<text x="140" y="130" text-anchor="middle" fill="#8b949e" font-size="12">頂部淨距 ≥1.2 m</text>
+<text x="140" y="150" text-anchor="middle" fill="#8b949e" font-size="12">操作／檢查空間 ≥ 廠牌要求</text>
+<text x="140" y="170" text-anchor="middle" fill="#8b949e" font-size="12">起重吊掛、搬運通道</text>
+<text x="140" y="190" text-anchor="middle" fill="#8b949e" font-size="12">煙囪出口（屋頂／牆面）</text>
+<text x="140" y="215" text-anchor="middle" fill="#d29922" font-size="12">緊急照明＋CO 偵測（燃煤油）</text>
+<!-- 設備區 -->
+<rect x="250" y="80" width="170" height="170" rx="8" fill="#161b22" stroke="#39c5cf"/>
+<text x="335" y="105" text-anchor="middle" fill="#e6edf3" font-size="13" font-weight="bold">給水／除氧設備區</text>
+<text x="335" y="130" text-anchor="middle" fill="#8b949e" font-size="12">除氧槽、軟化器</text>
+<text x="335" y="150" text-anchor="middle" fill="#8b949e" font-size="12">給水泵、控制盤</text>
+<text x="335" y="170" text-anchor="middle" fill="#8b949e" font-size="12">劑量裝置</text>
+<text x="335" y="195" text-anchor="middle" fill="#3fb950" font-size="12">地面洩漏坡度→集水溝</text>
+<!-- 油儲區 -->
+<rect x="440" y="80" width="170" height="170" rx="8" fill="#161b22" stroke="#d29922"/>
+<text x="525" y="105" text-anchor="middle" fill="#e6edf3" font-size="13" font-weight="bold">燃油儲藏區</text>
+<text x="525" y="130" text-anchor="middle" fill="#8b949e" font-size="12">防漏盤（容積 ≥ 最大槽 110%）</text>
+<text x="525" y="150" text-anchor="middle" fill="#8b949e" font-size="12">排油設施、接地</text>
+<text x="525" y="170" text-anchor="middle" fill="#8b949e" font-size="12">油氣偵測＋緊急關閉</text>
+<text x="525" y="195" text-anchor="middle" fill="#d29922" font-size="12">動火管制、禁煙</text>
+<!-- 通風 -->
+<rect x="660" y="40" width="290" height="220" rx="8" fill="#161b22" stroke="#8b949e"/>
+<text x="805" y="68" text-anchor="middle" fill="#e6edf3" font-size="14" font-weight="bold">通風與消防</text>
+<text x="680" y="100" fill="#8b949e" font-size="13">· 進／排風量：燃燒量＋油溫升，機械通風</text>
+<text x="680" y="124" fill="#8b949e" font-size="13">· 排風口：高處排熱、低處排油氣（CO 比空氣略輕但油氣重，雙層設）</text>
+<text x="680" y="148" fill="#8b949e" font-size="13">· 緊急電源照明（全區＋逃生路徑）</text>
+<text x="680" y="172" fill="#8b949e" font-size="13">· 消防：依「各類場所設置標準」（灑水／報警／滅火器）</text>
+<text x="680" y="196" fill="#8b949e" font-size="13">· 逃生門：向逃生方向開啟、不鎖死</text>
+<text x="680" y="220" fill="#8b949e" font-size="13">· 消防通路淨寬、地面不積油</text>
+<text x="680" y="244" fill="#f85149" font-size="13">· 動火許可制（儲油區／保溫施工）</text>
+</svg>
+</div>
+
+<h2 id="sec2">施工工法步驟</h2>
+<div class="card">
+<ol>
+<li><b>位置選定與平面確認</b>：鍋爐搬運路徑（門、梯、轉角）、吊車／起重機可達性、煙囪出口方向（不排向通風窗、逃生門、人行通道）。</li>
+<li><b>防火分區</b>：鍋爐房牆／樓板具防火時效（依設備編與消防要求），門用甲種防火門窗；貫穿管路處以不燃材防火封堵並留檢修口。</li>
+<li><b>淨距與空間</b>：鍋爐頂至天花板／樑 ≥ 1.2 m；鍋爐前操作面、兩側檢查面留足廠牌保養空間（常見 1.0–1.5 m）；鍋爐間淨距依設計（檢查機構要求）。</li>
+<li><b>通風系統</b>：計算燃燒進氣＋油面蒸發換氣；排風機耐熱（煙氣區不共用）；排氣口與進氣口分離避免短路；油氣偵測器裝於油位低處附近。</li>
+<li><b>消防設備</b>：依場所分組設置標準圖說施工；鍋爐房內設室內消火栓／灑水（如適用）；滅火器依油品（重油→乾粉／泡沫）。</li>
+<li><b>燃油儲藏</b>：油槽置於<b>防漏盤</b>上（盤容積 ≥ 最大油槽之 110%），盤邊有擋水堤；油槽接地；加油管、回油管、排氣管密閉；排油設施連通外部；儲量不超消防許可值。</li>
+<li><b>地面與排水</b>：鍋爐房地面耐溫、不滲油；向集水溝微坡（0.5–1%）；集水溝設隔油／集油坑；<b>鍋爐沖放（blowdown）水</b>溫度高，導引至冷卻或專用處理，不得直排明溝。</li>
+<li><b>照明與警報</b>：一般＋緊急雙路照明；油氣（LEL 10% 警報）／CO 偵測；警報聯鎖切斷油供（油氣偵測達標）。</li>
+<li><b>標示</b>：禁煙、動火許可、安全閥吹洩方向、沖放水位置、油管標示（流向）。</li>
+</ol>
+</div>
+
+<h2 id="params">關鍵參數速查表</h2>
+<div class="card" style="overflow-x:auto">
+<table>
+<tr><th>參數</th><th>標準／要點</th><th>位置</th></tr>
+<tr><td>鍋爐頂部淨距</td><td>最頂端至天花板／樑／配管 <b>≥ 1.2 m</b>（安全閥調整無礙處除外）</td><td>鍋爐上方空間</td></tr>
+<tr><td>防火分間</td><td>獨立防火構造分間＋甲種防火門窗；耐火時效依建築等級與使用設計</td><td>鍋爐房四周</td></tr>
+<tr><td>三項必備（§87）</td><td>緊急電源照明＋足量通風＋消防設備與操作／檢查空間</td><td>全室</td></tr>
+<tr><td>煙囪／排氣防火間距（排氣溫 ≥260℃）</td><td><b>15 cm</b>，或以 <b>≥10 cm 不燃材料</b>包覆</td><td>貫穿非不燃裝修處</td></tr>
+<tr><td>煙囪／排氣防火間距（排氣溫 &lt;260℃）</td><td>管徑之 <b>1/2</b>，或 <b>≥2 cm 不燃材料</b>包覆</td><td>同上</td></tr>
+<tr><td>油槽防漏</td><td>防漏盤／排油設施，儲量與油槽型式依消防機關管制</td><td>燃油儲藏區</td></tr>
+<tr><td>危險性機械門檻（蒸氣鍋爐）</td><td>最高使用壓力 &gt;1 kgf/cm²、或傳熱面積 &gt;1 m²、或胴體內徑 &gt;300 mm 且長 &gt;600 mm → 須竣工／定期檢查</td><td>影響檢查義務</td></tr>
+</table>
+<p style="color:var(--muted);font-size:12.5px">數值來源：鍋爐及壓力容器安全規則、建築技術規則（設備編§87、燃氣相關條文）、危險性機械及設備安全檢查規則（檢索 2026-12，以官方現行版為準）；耐火時效、通風量、儲油上限依設計書與檢查機構／消防機關要求。</p>
+</div>
+
+<h2 id="checklist">應注意項目</h2>
+<div class="card">
+<details open><summary>A. 防火分區與空間</summary>
+<ul>
+<li>鍋爐房頂部淨距 1.2 m 是「至天花板／樑／鍋爐上方配管」——<b>上方配管也算</b>，主管跨過鍋爐上方時要提標高。</li>
+<li>防火門不得常開門鎖住或塞住；逃生方向開啟。</li>
+<li>煙囪貫穿屋頂／牆面須防火封堵＋防雨、防鳥；貫穿防火牆時不得影響排氣。</li>
+</ul></details>
+<details><summary>B. 通風與氣測</summary>
+<ul>
+<li>燃煤油鍋爐房加裝 <b>CO 偵測</b>（重油不完全燃燒）＋油氣偵測；偵測器定期檢定。</li>
+<li>油氣偵測位置依氣體重輕：重油蒸氣（油面）低處；若用 LPG／NG 需考慮低／高兩處（天然氣輕、往上）。</li>
+<li>通風量不足→油溫升高閃蒸、油氣飽和→爆炸下限風險；通風設計量應保留 20% 餘量。</li>
+</ul></details>
+<details><summary>C. 燃油儲藏</summary>
+<ul>
+<li>防漏盤 110% 容積是「最大單槽」基準；多槽共盤時依消防機關要求。</li>
+<li>油槽、油泵、油路要<b>靜電接地</b>；加油前接地夾先接。</li>
+<li>儲油區與鍋爐燃燒器之間距離、與電氣盤距離依消防標準；動火作業（焊接保溫、油漆）須動火許可＋滅火機旁備。</li>
+</ul></details>
+<details><summary>D. 排水與沖放水</summary>
+<ul>
+<li>沖放水（低水位沖放、每日吹放）100℃ 以上，管口要導引、警示；不得朝人可及方向。</li>
+<li>鍋爐房地板滲油→防滑＋隔油；集油坑定期清污（油泥）。</li>
+</ul></details>
+</div>
+
+<h2 id="sec4">驗收重點</h2>
+<div class="card">
+<ul>
+<li>鍋爐房設置（構造、出入口、消防）列入<b>鍋爐竣工檢查</b>項目（勞動部）——建方／消防驗收與勞工安全竣工檢查兩軌，<b>都要過</b>。</li>
+<li>油氣／CO 偵測與聯鎖動作測試（人工加油氣測點驗證）。</li>
+<li>通風量量測（風速×斷面）與設計比對紀錄。</li>
+<li>防漏盤容量實量（槽容積×110%）。</li>
+</ul>
+</div>
+
+<div class="co g"><b>施工順序建議</b>：鋼構／隔間→通風管→油槽防漏盤→鍋爐就位（見 <a href="02_鍋爐本體安裝_工法.html">02 工法</a>）→ 管路 → 消防 → 聯鎖測試 → 竣工檢查。</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="index.html">← 返回目錄</a><span class="sep">·</span><a href="02_鍋爐本體安裝_工法.html">鍋爐本體安裝 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29</p>
+</div>
+</body>
+</html>

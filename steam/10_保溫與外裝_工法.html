@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 保溫與外裝｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 10 保溫與外裝</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="10_保溫與外裝_法規.html">📜 法規</a><a class="on" href="10_保溫與外裝_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">材料選用</a><a href="#sec2">施工工法要點</a><a href="#structure">🧱 層構造與厚度</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>10 保溫與外裝｜工法</h1>
+
+<p style="color:var(--muted)">蒸氣管線與設備保溫（礦物棉＋外裝）的施工要點。厚度與外表面溫度依設計書；本頁為施工與驗收指引。法規底線見 <a href="10_保溫與外裝_法規.html">法規頁</a>。</p>
+
+<h2 id="sec1">材料選用</h2>
+<div class="card">
+<table>
+<tr><th>材料</th><th>耐溫（常用）</th><th>適用處</th><th>特性</th></tr>
+<tr><td><b>礦物棉（岩棉／玻璃棉）</b></td><td>≤650℃（依牌號）</td><td>蒸氣管（低／中壓）、閥門、煙道外側</td><td>不燃、成本低、怕潮（外裝必密）</td></tr>
+<tr><td><b>硅酸鈣（陶瓷纖維複合）</b></td><td>≤1000℃ 級</td><td>高壓／高過熱蒸氣、鍋爐本體</td><td>耐溫高、剛性好</td></tr>
+<tr><td><b>陶瓷纖維（硅酸鋁纖維）</b></td><td>≤1000℃ 級</td><td>鍋爐、高溫和煙道</td><td>輕、耐溫高</td></tr>
+<tr><td><b>外裝（casing）</b></td><td>—</td><td>所有保溫外層</td><td>鋅花鋼／彩鍍板；室外型防雨密封</td></tr>
+</table>
+<p style="color:var(--muted);font-size:13px">選材依<b>管壁溫度</b>（非流體溫度）與<b>耐燃性</b>要求（01 類鍋爐房）；保溫材料厚度由節能計算決定（GB 50341），目標外表面溫度 ≤50–55℃（防燙，法規頁）。</p>
+</div>
+
+<h2 id="sec2">施工工法要點</h2>
+<div class="card">
+<ol>
+<li><b>保溫前</b>：管線<b>除鏽＋清潔＋乾燥</b>（吹出管內水氣）；油漆完成（保溫壓住未刷漆面＝後腐蝕隱患）；<b>保溫後不要動焊</b>（焊接在保溫前完成，保溫後焊接＝熱斑燒棉）。</li>
+<li><b>環繞緊貼</b>：保溫塊／板<b>同管徑規格</b>貼齊，接縫<b>錯縫（不直縫相連）</b>、無空鼓；直管環縫沿軸向錯開，彎頭用<b>彎頭保溫件</b>（不切割直塊硬塞）。</li>
+<li><b>箍緊</b>：不銹鋼／鍍鋅鋼帶<b>間距 300–400 mm</b>，張力均勻（鬆＝塌陷、緊＝變形）；穿牆／穿樓板處<b>保溫不進防火封堵區</b>（03 類／01 類：封堵與保溫分界清楚）。</li>
+<li><b>支架與保溫</b>：保溫層<b>不壓住支架</b>（熱橋），支架處留保溫托架；<b>滑動支架（03 類）處保溫預留伸縮</b>（切縫方向對準熱脹側）。</li>
+<li><b>閥門／儀表</b>：卻水器、減壓閥（06 類）、流量計（09 類）用<b>可拆式保溫</b>（鉤扣／螺絲式），<b>動作部件（手輪、指示、銘牌）不包</b>；卻水器保溫拆修動線留好。</li>
+<li><b>外裝</b>：板片搭接<b>順水（上蓋下）</b>、室外型<b>防雨密封</b>；外裝與支架、閥門間留縫；<b>防燙警示</b>：保溫後外表面仍需可觸碰位置加<b>防燙塗裝／警示</b>。</li>
+<li><b>驗收</b>：負荷態<b>紅外測外表面溫度</b>對照設計值；目視<b>無直縫、無塌陷、無脫落</b>；卻水器／儀表可拆驗證；紀錄入竣工報告＋O&amp;M。</li>
+</ol>
+</div>
+
+<div class="co w"><b>水鎚預防（與 03 類）</b>：保溫不良→管線冷凝不均→水鎚。保溫驗收與暖管程序（03 類）一起核，<b>低點疏水點（04 類）保溫後仍可操作</b>。</div>
+
+<h2 id="structure">層構造示意與厚度速查</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="760" height="210" viewBox="0 0 760 210" role="img" aria-label="保溫層構造剖面">
+<defs>
+<marker id="ar10" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 z" fill="#8b949e"/></marker>
+</defs>
+<!-- 剖面同心圓 -->
+<circle cx="150" cy="105" r="58" fill="#1c2128" stroke="#39c5cf" stroke-width="2"/>
+<circle cx="150" cy="105" r="46" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+<circle cx="150" cy="105" r="30" fill="#2d333b" stroke="#58a6ff" stroke-width="2"/>
+<circle cx="150" cy="105" r="14" fill="#d29922" opacity="0.85"/>
+<text x="150" y="109" text-anchor="middle" fill="#0d1117" font-size="11" font-weight="bold">蒸氣</text>
+<!-- 標註 -->
+<g font-size="13" fill="#e6edf3">
+<line x1="215" y1="55" x2="330" y2="38" stroke="#39c5cf" marker-end="url(#ar10)"/>
+<text x="335" y="42" fill="#39c5cf">外裝（鋁板／鍍鋅板）＋捆扎</text>
+<line x1="200" y1="140" x2="330" y2="160" stroke="#3fb950" marker-end="url(#ar10)"/>
+<text x="335" y="164" fill="#3fb950">防水／防潮層</text>
+<line x1="185" y1="88" x2="330" y2="88" stroke="#58a6ff" marker-end="url(#ar10)"/>
+<text x="335" y="92" fill="#58a6ff">保溫層（礦物棉，直縫錯開）</text>
+</g>
+<text x="520" y="110" fill="#8b949e" font-size="12.5">施工順序由內向外：</text>
+<text x="520" y="130" fill="#e6edf3" font-size="12.5">鋼管→保溫層→防水層→外裝</text>
+<text x="520" y="150" fill="#8b949e" font-size="12">每層環向捆扎，咬縫錯開；</text>
+<text x="520" y="168" fill="#8b949e" font-size="12">卻水器／儀表處留可拆構造</text>
+</svg>
+<h3 style="margin-top:10px">保溫厚度速查（工程參考值）</h3>
+<table>
+<tr><th>管徑</th><th>建議保溫厚度</th><th>管徑</th><th>建議保溫厚度</th></tr>
+<tr><td>DN15–DN50</td><td>40–50 mm</td><td>DN125–DN200</td><td>75–100 mm</td></tr>
+<tr><td>DN65–DN100</td><td>50–75 mm</td><td>DN250 以上</td><td>100–150 mm</td></tr>
+</table>
+<p style="color:var(--muted);font-size:12.5px">上表為常壓～1.0 MPa 級蒸氣管、目標外表面溫度 ≤55℃ 之工程慣用參考；實際厚度依設計書與 GB 50341 類熱工保溫設計計算（管溫／環境溫／節能標準），驗收以外表面溫度（紅外，負荷態）對照設計值。</p>
+</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>施工</summary>
+<ul>
+<li>□ 管線除鏽刷漆完成才保溫；□ 焊接全在保溫前完成；□ 接縫錯縫、無直縫。</li>
+<li>□ 鋼帶間距 300–400 mm、張力均勻；□ 支架處留托架、滑動處留伸縮縫。</li>
+<li>□ 卻水器／儀表可拆保溫、動作部件外露；□ 外裝順水搭接＋防雨密封。</li>
+</ul></details>
+<details><summary>驗收與 O&amp;M</summary>
+<ul>
+<li>□ 負荷態外表面溫度紅外測溫對照設計值；□ 目視無塌陷／直縫；□ 卻水器拆修驗證；□ 保溫損壞補修 SOP 入 O&amp;M。</li>
+</ul></details>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="09_儀控與監控_工法.html">← 儀控與監控</a><span class="sep">·</span><a href="11_醫院滅菌與潔淨蒸氣_工法.html">醫院滅菌與潔淨蒸氣 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜厚度／耐溫數值依型錄與設計書為準。</p>
+</div>
+</body>
+</html>

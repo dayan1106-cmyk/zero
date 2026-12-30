@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>14 設計原理｜排佈與閱讀</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.g{border-color:var(--grn)}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:middle;margin-right:6px}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #39c5cf}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card,.co{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 14 設計原理</a><span class="bc-cur">meta</span>
+<span class="seg"><a href="12_法規總表.html">📋 總表</a> <a href="13_公共工程施工規範準則.html">🏗 準則</a> <a class="on" href="14_設計原理.html">📐 原理</a></span>
+
+<div class="toc">
+<a href="#p1">六大原則</a><a href="#p2">頁面結構</a><a href="#p3">色彩語意</a><a href="#p4">本次改動</a><a href="#p5">緩做／不做</a><a href="#p6">維護規則</a>
+</div>
+</div></div>
+
+
+<div class="wrap">
+
+<h1>14 設計原理｜排佈與閱讀</h1>
+<p style="color:var(--muted)">本頁記錄整個 HTML 系列的設計原理與本次改版的依據，日後維護時照此維持一致性。排佈決策經 Gemini（gemini-3-flash-preview）專家審議後定案（2026-12-29）。</p>
+
+
+
+<h2 id="p1">一、六大設計原則（日後維護依此）</h2>
+<div class="card">
+<ol>
+<li><b>資訊分層（Hierarchy）</b>：標題必帶編號——h1＝類別（如「03 蒸氣主管路」）、h2＝功能區塊（法源／步驟／參數／Checklist）、h3＝具體步驟。層級不跳級。</li>
+<li><b>色彩語意（Semantic Color）</b>：<span class="sw" style="background:var(--acc)"></span>藍＝規範／法條、<span class="sw" style="background:var(--grn)"></span>綠＝實作／工法、<span class="sw" style="background:var(--yel)"></span>黃＝注意／警告、<span class="sw" style="background:var(--red)"></span>紅＝危險／禁止。同一系列所有頁同一套語意，不改色。</li>
+<li><b>拇指法則（Thumb-friendly）</b>：可點擊元件高度 ≥44px；重要切換放在螢幕下半部；TOC 膠囊按鈕可單手橫捲。</li>
+<li><b>零死角導覽（No Dead Ends）</b>：每頁底部都有「返回目錄」與「下一類／上一類」；麵包屑隨時可回目錄，不用靠瀏覽器後退鍵。</li>
+<li><b>離線優先（Offline First）</b>：禁止外部 CDN（不用 Google Fonts、不用圖床）；全部 system 字體＋內嵌 SVG，地下室／無訊號工地直接開檔可用。</li>
+<li><b>掃視優化（Scannability）</b>：關鍵參數（壓力、溫度、尺寸、週期）一律<b>加粗</b>，警示用 <span style="color:var(--yel)">--yel 高亮</span>；表格只放「要記住的數值」，說明放表前一句話。</li>
+</ol>
+</div>
+
+<h2 id="p2">二、頁面結構（統一模板）</h2>
+<div class="card">
+<ol>
+<li><b>頂色條</b>（4px）：藍＝法規頁／index／12、綠＝工法頁、青＝13/14 準則與原理——一眼知道這是哪種頁。</li>
+<li><b>整合式 sticky 頂行（≤60px 一行）</b>：⌂ NN 類別名＋「法則⇄工法」分節開關（seg）＋TOC 膠囊橫向捲動區，三者同行；首視口不再被麵包屑、目錄列、膠囊列三層佔掉。</li>
+<li><b>頁內錨點目錄（TOC 膠囊）</b>：膠囊收在 sticky 頂行內橫向捲動，一鍵直達該頁每個 h2 區塊；「Checklist」膠囊加 ⚠️ 圖示（安全相關優先）；h2 加 <code>scroll-margin-top</code> 避免置頂導覽擋標題。</li>
+<li><b>內容固定順序</b>：法規頁＝法源速查表→關鍵法條→檢查週期→跨類引用；工法頁＝示意圖→工法步驟→參數表→應注意 Checklist（折疊）→常見問題快診→本類頁簽。</li>
+<li><b>底部導覽列（navline）</b>：「← 上一類」＋「下一類 →」＋📋 法規總表；類別 01→11 依序連成鏈（01 的上一類＝返回目錄、11 的下一類＝12 總表），12→13→14→返回目錄，全鏈無死路。法↔工切換上移至頂行分節開關。</li>
+</ol>
+<p style="color:var(--muted);font-size:12.5px">index 為入口頁：系統總覽圖→<b>快速行動（任務導向入口）</b>→分類卡片格（A~F 組）→週期快速對照表。</p>
+</div>
+
+<h2 id="p3">三、色彩語意速查</h2>
+<div class="card">
+<table>
+<tr><th>顏色</th><th>代號</th><th>用途</th></tr>
+<tr><td><span class="sw" style="background:#58a6ff"></span>藍</td><td>--acc</td><td>法源、規範、連結、法規頁頂條</td></tr>
+<tr><td><span class="sw" style="background:#3fb950"></span>綠</td><td>--grn</td><td>工法／實作、通過、工法頁頂條</td></tr>
+<tr><td><span class="sw" style="background:#d29922"></span>黃</td><td>--yel</td><td>注意、警告、關鍵參數高亮</td></tr>
+<tr><td><span class="sw" style="background:#f85149"></span>紅</td><td>--red</td><td>危險、禁止、BI 陽性等失效流程</td></tr>
+<tr><td><span class="sw" style="background:#39c5cf"></span>青</td><td>--teal</td><td>準則層（13）、設計原理（14）</td></tr>
+<tr><td><span class="sw" style="background:#bc8cff"></span>紫</td><td>--pur</td><td>醫院端（11）元素</td></tr>
+</table>
+</div>
+
+<h2 id="p4">四、本次改動（2026-12-29，Gemini 審議後執行）</h2>
+<div class="card">
+<table>
+<tr><th>#</th><th>改動</th><th>位置</th><th>效益</th></tr>
+<tr><td>1</td><td>任務導向「快速行動」入口（⚖️法規速查／📏週期參數／🏗施工準則／⚡現場檢查清單，深鏈到錨點）</td><td>index</td><td>現場人員依「當下要做的動作」進場，不再只有分類的單一入口</td></tr>
+<tr><td>2</td><td>麵包屑＋頁頂色條（藍＝法規、綠＝工法）</td><td>全頁</td><td>解決 22 頁「長得一樣」的迷失感</td></tr>
+<tr><td>3</td><td>頁內錨點 TOC 膠囊列（h2 全部錨點化）</td><td>全長頁</td><td>手機端免長距捲動，一鍵直達 Checklist／參數表</td></tr>
+<tr><td>4</td><td>麵包屑＋分節開關＋TOC 膠囊合併為單一 sticky 行（≤60px，橫向捲動）；12/13/14 改用 meta 分節（總表／準則／原理）</td><td>全 25 內容頁</td><td>首視口釋放約兩行高度；同類法則⇄工法一鍵切換</td></tr>
+<tr><td>5</td><td>底部 navline 加「← 上一類」按鈕，類別依序連成鏈（01 從目錄進、11 出到 12 總表、14 回目錄）</td><td>全 25 內容頁</td><td>順向/逆向導覽全鏈無死路</td></tr>
+<tr><td>6</td><td>index 分組標題與 01–11 編號對齊（A｜01–02・B｜03–05・C｜06–07・D｜08–10・E｜11・F｜13）；Checklist 膠囊加 ⚠️</td><td>index＋全頁</td><td>字母分組與數字順序不再錯位</td></tr>
+<tr><td>7</td><td>全專案繁體修字（02/03/10/14 共 11 處簡體殘留）＋26 頁跨頁連結／錨點全數掃描通過</td><td>全專案</td><td>零死鏈、無簡體錯字</td></tr>
+<tr><td>8</td><td>bc 麵包屑加 <code>.top .in .bc{flex:0 0 auto;white-space:nowrap}</code>（長類名頁 04/09/13 頂行曾被 flex 壓扁換行到 79–101px）；全 25 內容頁重測 ≤57px，零橫向溢出</td><td>全 25 內容頁</td><td>頂行高度全頁一致 ≤60px</td></tr><tr><td>9</td><td>手機視埠掃描（390px）：04 工法 59px 橫溢＝類型表卡缺 overflow-x；全 26 頁 <code>.card</code> 統一補 <code>overflow-x:auto</code>。另加全專案統一 <code>@media print</code> 列印層（藏導覽、白底黑字）</td></tr>
+</table>
+</div>
+
+<h2 id="p5">五、緩做與不做（審議結論）</h2>
+<div class="card">
+<table>
+<tr><th>項</th><th>結論</th><th>原因</th></tr>
+<tr><td>手機底部固定「法規／工法」切換列</td><td>緩做</td><td>單手操作再加分，但要先調 CSS 防遮擋內容；現行頂列切換已可用</td></tr>
+<tr><td>列印優化 CSS（@media print：藏導覽列／頁尾、白底黑字、圖文轉黑）</td><td><b>完成</b>（2026-12-30）</td><td>全 26 頁統一 <code>@media print</code> 規則；折疊清單印刷前需手動展開（純靜態頁不引 JS）</td></tr>
+<tr><td>全站關鍵字搜尋</td><td><b>不做</b></td><td>過度設計：靜態 HTML 維護成本高，現場人員习慣按分類找而非打字</td></tr>
+</table>
+</div>
+
+<h2 id="p6">六、維護規則（加新頁時照做）</h2>
+<div class="co g"><ul>
+<li>新類別＝照「頁面結構」模板起兩頁（法規／工法），頂色條、麵包屑、TOC、頁簽四件不缺。</li>
+<li>TOC 錨點用語意 id（checklist／faq／params／cycle…），新增 h2 時補進 TOC 膠囊列。</li>
+<li>顏色只用語意代號（--acc/--grn/--yel/--red），不新增色值。</li>
+<li>index 卡片組（A~F）加卡時維持編號順序；快速行動入口只放「任務動詞」級別，不塞類別。</li>
+<li>法源條文只寫要點＋連結，全文以官方資料庫為準（同 12 頁提醒）。</li>
+</ul></div>
+
+<h2>本類頁簽</h2>
+<div class="card"><a href="index.html">目錄</a>　｜　<a href="12_法規總表.html">📜 法規總表</a>　｜　<a href="13_公共工程施工規範準則.html">🏗 施工準則</a>　｜　<a href="14_設計原理.html">📐 設計原理（本頁）</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜審議：Gemini gemini-3-flash-preview（排佈診斷＋優先級改法清單）。</p>
+</div>
+<div class="card navline" style="margin-top:14px"><a href="13_公共工程施工規範準則.html">← 13 施工準則</a><span class="sep">·</span><a href="index.html">返回目錄 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+</body>
+</html>

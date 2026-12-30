@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>13 公共工程施工規範準則｜要點</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #39c5cf}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 13 施工規範準則</a><span class="bc-cur">meta</span>
+<span class="seg"><a href="12_法規總表.html">📋 總表</a> <a class="on" href="13_公共工程施工規範準則.html">🏗 準則</a> <a href="14_設計原理.html">📐 原理</a></span>
+
+<div class="toc"><a href="#arch">施工規範文件架構（台灣施工規範模式）</a><a href="#qa3">公共工程三級品管制度（工程會）</a><a href="#flow">施工前／中／後 要點流程</a><a href="#sec4">引用準則速查（本專案相關）</a><a href="#audit">查核作業參考基準（管理績效）重點</a><a href="#apply">本蒸汽系統工程對照應用</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+
+<div class="wrap">
+
+<h1>13 公共工程施工規範準則｜要點</h1>
+
+<p style="color:var(--muted)">本頁為「施工標準準則」層級（與法規頁並列）：公共工程施工規範之文件架構、三級品管制度、查核基準與本蒸汽系統工程之對照應用。法規條文見各類法規頁與 <a href="12_法規總表.html">12 法規總表</a>。</p>
+
+<h2 id="arch">一、施工規範文件架構（台灣施工規範模式）</h2>
+<p>各機關施工規範依行政院公共工程委員會「施工綱要規範」編定，採 <b>四部分制</b>，契約文件＝圖說＋施工規範（＋招標文件及契約要項）：</p>
+<div class="grid">
+<div class="card"><b style="color:var(--acc)">0 篇 招標文件及契約要項</b>
+<p style="color:var(--muted);font-size:13px">契約文件組成、一般要求（01 篇）</p></div>
+<div class="card"><b style="color:var(--acc)">通則（1 章）</b>
+<p style="font-size:13px">1.1 章概要｜1.2 工作範圍（管理責任／施工要領／品管標準／檢驗程序／<b>自主檢查表</b>／<b>不合格品管制</b>／矯正預防／內部稽核／文件紀錄）｜1.3 相關章節｜1.4 相關準則（CNS／ASTM／AWS／法規）｜1.5 資料送審（品質計畫、製造商證明書、施工方法說明）</p></div>
+<div class="card"><b style="color:var(--acc)">2 章 產品</b>
+<p style="font-size:13px">材料／設備規格、進廠證明、出廠檢驗報告（本專案＝鍋爐、管路、閥件、儀控）</p></div>
+<div class="card"><b style="color:var(--acc)">3 章 施工</b>
+<p style="font-size:13px">準備工作、品質計畫、品管工作（施工流程、試驗檢驗、施工照相、紀錄管理）；機電類另含<b>設備功能運轉檢測程序及標準</b></p></div>
+</div>
+<div class="co g"><b>本頁定位</b>：01～11 類「工法頁」回答「怎麼做」；本頁回答「公共工程契約下，做到什麼標準、要送什麼紀錄、誰查核」——施工前資料送審、施工中 HOLD 點、施工後紀錄請款三階段。</div>
+
+<h2 id="qa3">二、公共工程三級品管制度（工程會）</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="980" height="150" viewBox="0 0 980 150" role="img" aria-label="三級品管">
+<defs><marker id="tg" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#3fb950"/></marker></defs>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="40" width="270" height="70" rx="10" fill="#12161d" stroke="#3fb950" stroke-width="2"/>
+<text x="155" y="66" fill="#3fb950" font-weight="bold">第一級 品質管制 QC</text>
+<text x="155" y="88" fill="#8b949e" font-size="11.5">承包商品管人員「自主品管」</text>
+<text x="155" y="104" fill="#8b949e" font-size="11.5">自主檢查表＋不合格品管制</text>
+<rect x="355" y="40" width="270" height="70" rx="10" fill="#12161d" stroke="#58a6ff" stroke-width="2"/>
+<text x="490" y="66" fill="#58a6ff" font-weight="bold">第二級 品質保證 QA</text>
+<text x="490" y="88" fill="#8b949e" font-size="11.5">主辦機關（含監造）督導查核</text>
+<text x="490" y="104" fill="#8b949e" font-size="11.5">抽查、複查、HOLD 點會驗</text>
+<rect x="690" y="40" width="270" height="70" rx="10" fill="#12161d" stroke="#bc8cff" stroke-width="2"/>
+<text x="825" y="66" fill="#bc8cff" font-weight="bold">第三級 評鑑及查核</text>
+<text x="825" y="88" fill="#8b949e" font-size="11.5">上級機關「施工品質評鑑及查核小組」</text>
+<text x="825" y="104" fill="#8b949e" font-size="11.5">對新興公共工程評鑑查核</text>
+<line x1="290" y1="75" x2="352" y2="75" stroke="#3fb950" stroke-width="2" marker-end="url(#tg)"/>
+<line x1="625" y1="75" x2="687" y2="75" stroke="#58a6ff" stroke-width="2" marker-end="url(#tg)"/>
+</g>
+</svg>
+<ul>
+<li><b>第一級（承包商品管人員）</b>：施工方法／步驟／檢驗計畫<b>施工前送工程司核備</b>；每階段檢查合格、填<b>自主檢查表</b>經工地代表＋品管簽認後，<b>始得進下一階段</b>；材料設備進場備出廠證明／檢驗報告，不符即退貨。</li>
+<li><b>第二級（監造）</b>：查核自主檢查表、抽查或全面複查；「完成後不易由外觀檢驗品質之施工項目，應<b>事先通知工程司到場監督</b>」（HOLD 點做法）。</li>
+<li><b>第三級（上級機關）</b>：評鑑查核小組抽驗新興工程。</li>
+</ul>
+</div>
+
+<h2 id="flow">三、施工前／中／後 要點流程</h2>
+<div class="card">
+<table>
+<tr><th>階段</th><th>要點</th><th>產出紀錄</th></tr>
+<tr><td><b>施工前</b></td><td>提「施工方法、施工步驟及施工中的檢驗作業計畫」送審；訂品質計畫（整體／分項）；材料檢（試）驗計畫（抽樣頻率、項目、實驗室）；水壓／氣壓試驗、點火試驗計畫</td><td>品質計畫、施工方法說明、試驗計畫（核備）</td></tr>
+<tr><td><b>進場</b></td><td>鍋爐／管路／閥件／儀控逐批查驗：出廠證明、銘牌（型號／壓力／容量／焊號）、焊接紀錄；不符規格退貨</td><td>進場查驗紀錄＋自主檢查表</td></tr>
+<tr><td><b>施工中</b></td><td>HOLD 點會驗（不可見工項事先通知監造）：水壓試驗、點火試驗、焊道非破壞試驗、安全閥調定；施工照相（前／中／後，遮蔽前拍照、標尺註明尺寸）；不合格品管制＋矯正預防</td><td>試驗報告、照相、自主檢查表</td></tr>
+<tr><td><b>施工後</b></td><td>各施工階段完整紀錄＋照片歸檔；設備功能運轉檢測（試運轉）紀錄；依「工程施工查核作業參考基準」管理績效查核；文件請款</td><td>竣工紀錄、試運轉報告、竣工圖說</td></tr>
+</table>
+</div>
+<div class="co w"><b>HOLD 點（本專案建議列入 ITP）</b>：鍋爐竣工檢查（依鍋爐及壓力容器安全規則）、水壓試驗（危險性機械竣工檢查倍率）、點火／試運轉、安全閥調定、焊道 NDT 結果核可——契約 ITP 依業主／監造核定之版本執行。</div>
+
+<h2 id="sec4">四、引用準則速查（本專案相關）</h2>
+<div class="card">
+<table>
+<tr><th>類別</th><th>準則</th><th>應用</th></tr>
+<tr><td rowspan="3"><b>鋼材／焊接</b></td><td><code>AWS D1.1</code> 結構焊接規範</td><td>鋼構／支架焊道（依契約版本）</td></tr>
+<tr><td><code>CNS 2947</code>（銲接結構用軋鋼料）、<code>CNS 7993</code>（H 型鋼）</td><td>結構用鋼材</td></tr>
+<tr><td><code>ASTM A36 / A108</code>、<code>AISC</code> 鋼結構施工手冊</td><td>結構鋼料與組立</td></tr>
+<tr><td rowspan="3"><b>管路／管件</b></td><td><code>CNS 4435</code> 一般結構用碳鋼鋼管</td><td>管路用碳鋼管（管體規格以契約與設備廠銘牌為準）</td></tr>
+<tr><td><code>CNS 3124 / 3125</code> 六角頭螺栓</td><td>法蘭連接</td></tr>
+<tr><td>焊道非破壞試驗 <code>CNS 12618</code>（超音波）、<code>13020</code>（射線）、<code>13341</code>（磁粒）</td><td>鍋爐本體／壓力管焊道抽驗（依檢查機構要求抽驗比例）</td></tr>
+<tr><td><b>實驗室認證</b></td><td><code>CNS 17025</code>（ISO/IEC 17025）</td><td>材料／焊接試驗送驗實驗室之認證能力要求</td></tr>
+<tr><td><b>法規（並行引用）</b></td><td>鍋爐及壓力容器安全規則、危險性機械及設備安全檢查規則、建築管理規則、消防法、空氣污染防制法、職業安全衛生法</td><td>詳見各類的「法規」頁與 <a href="12_法規總表.html">12 法規總表</a></td></tr>
+</table>
+<p style="color:var(--muted);font-size:12.5px">⚠ 鍋爐本體與壓力管路之材質（如碳鋼管 A106 級）、焊接程序規範（WPS/PQR）與非破壞試驗抽驗比例，<b>以契約文件、設備廠製造規範與檢查機構核可版本為準</b>，本表僅列施工規範準則常引之標準。</p>
+</div>
+
+<h2 id="audit">五、查核作業參考基準（管理績效）重點</h2>
+<div class="card">
+<details open><summary>查核細項（依「工程施工查核作業參考基準」）</summary>
+<ul>
+<li><b>施工管理</b>：施工計畫／工地組織／安衛計畫、專職安衛人員；進度管理機制（預定與實際管制圖）、落後時因應對策。</li>
+<li><b>施工查驗紀錄</b>：各施工階段完整紀錄與照片、鋼構製作組立檢驗紀錄、試驗紀錄、安衛檢查紀錄。</li>
+<li><b>材料檢驗紀錄</b>：鋼材出廠證明、高拉力螺栓與焊條材質證明、機電設備（空調／消防／水電）<b>測試紀錄</b>——本專案對應鍋爐／儀控測試報告。</li>
+<li><b>施工照相</b>：事先規劃時機與位置（施工前／中／後）；回填與遮蔽前拍照，需顯示尺寸者以標尺或標示板註明同拍。</li>
+<li><b>結構參考值（鍋爐基礎／鋼構涉混凝土時）</b>：模板垂直容許 ±20mm/3m、鋼構垂直 ±15mm/3m、鋼筋保護層梁≥3cm 柱≥4cm 版牆≥1.5cm 等（詳見該基準查核細項表）。</li>
+</ul></details>
+</div>
+
+<h2 id="apply">六、本蒸汽系統工程對照應用</h2>
+<div class="card">
+<table>
+<tr><th>對照</th><th>本專案做法</th></tr>
+<tr><td>01 鍋爐房與防火（工法頁）</td><td>鍋爐房基礎混凝土／鋼構依「查核基準」容許誤差；防火封堵施工遮蔽前<b>拍照＋標尺</b>（03 類做法）</td></tr>
+<tr><td>02 鍋爐本體安裝</td><td>進場查驗：出廠證明＋銘牌＋焊號對照；<b>水壓試驗＝HOLD 點</b>通知監造會驗；竣工檢查紀錄</td></tr>
+<tr><td>03 蒸氣主管路</td><td>焊道 NDT 抽驗（比例依檢查機構）；坡度／支架檢查納入自主檢查表；管路系統水壓試驗紀錄</td></tr>
+<tr><td>06 安全與減壓設備</td><td>安全閥調定紀錄（設定壓力、起跳／回座）、減壓站壓力校驗</td></tr>
+<tr><td>09 儀控與監控</td><td>設備功能運轉檢測程序及標準（機電施工規範 3.1 之要求）：連鎖邏輯測試、警報／檢點紀錄</td></tr>
+<tr><td>11 醫院滅菌</td><td>autoclave 試滅（B-D／BI）＝設備功能檢測紀錄，併入竣工文件</td></tr>
+<tr><td>請款</td><td>依章節實際數量計價；試驗／查驗紀錄作為階段驗收與請款佐證</td></tr>
+</table>
+</div>
+
+<div class="co d"><b>提醒</b>：本頁準則要點為公共工程施工規範之通行架構整理；<b>各案契約採用的施工規範版本、ITP（檢驗試驗計畫）與查核小組細目以業主核定契約文件為準</b>。法規側請並閱各類的「法規」頁。</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="12_法規總表.html">← 12 法規總表</a><span class="sep">·</span><a href="14_設計原理.html">14 設計原理 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29｜依據：工程會施工綱要規範架構、公共工程施工品質管理制度（三級品管）、工程施工查核作業參考基準、各市政府施工規範（通則／產品／施工模式）。</p>
+</div>
+</body>
+</html>

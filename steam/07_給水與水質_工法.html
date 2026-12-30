@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>07 給水與水質｜工法</title>
+<style>
+:root{--bg:#0d1117;--bg2:#161b22;--border:#30363d;--fg:#e6edf3;--muted:#8b949e;--acc:#58a6ff;--grn:#3fb950;--yel:#d29922;--red:#f85149;--pur:#bc8cff;--teal:#39c5cf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.7 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+.wrap{max-width:1060px;margin:0 auto;padding:0 14px 60px}
+.top{position:sticky;top:0;z-index:9;background:var(--bg2);border-bottom:1px solid var(--border)}
+.top .in{max-width:1060px;margin:0 auto;padding:10px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.top a{color:var(--acc);text-decoration:none;font-size:13px}
+.top .t{font-size:14px;font-weight:700}
+h1{font-size:26px;margin:18px 0 6px}h2{font-size:19px;margin:26px 0 10px;border-bottom:1px solid var(--border);padding-bottom:6px}h3{font-size:16px;margin:16px 0 8px}
+.card{overflow-x:auto;card{background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:14px 16px;margin:12px 0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+th,td{border:1px solid var(--border);padding:7px 9px;text-align:left;vertical-align:top}
+th{background:#1c2128;white-space:nowrap}
+.co{border-left:4px solid var(--acc);background:#12161d;padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0}
+.co.w{border-color:var(--yel)}.co.d{border-color:var(--red)}.co.g{border-color:var(--grn)}
+.tag{display:inline-block;background:#1c2128;border:1px solid var(--border);color:var(--muted);border-radius:999px;padding:1px 9px;font-size:11.5px;margin-right:4px}
+ul,ol{padding-left:22px}li{margin:5px 0}
+a{color:var(--acc)}
+code{background:#1c2128;border-radius:4px;padding:1px 5px;font-size:.9em}
+details{background:var(--bg2);border:1px solid var(--border);border-radius:8px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700}
+@media(max-width:640px){body{font-size:14px}h1{font-size:21px}}
+</style>
+<style>
+body{border-top:4px solid #3fb950}
+.toc{display:flex;gap:6px;overflow-x:auto;padding:10px 2px;scrollbar-width:none}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:0 0 auto;white-space:nowrap;background:#1c2128;border:1px solid #30363d;color:#e6edf3;border-radius:999px;padding:5px 14px;font-size:13px;text-decoration:none}
+h2{scroll-margin-top:74px}
+.bc{color:#8b949e;text-decoration:none;font-size:13px}
+.bc-cur{color:#e6edf3;font-weight:700;font-size:13px}
+</style>
+<style>
+.top .in{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+.top .in::-webkit-scrollbar{display:none}
+.toc{flex:1 1 auto;padding:0;min-width:80px}
+.toc a{font-size:12px;padding:3px 10px}
+.seg{display:inline-flex;gap:4px;flex:0 0 auto}
+.seg a{padding:3px 10px;border-radius:999px;font-size:12px;background:#1c2128;border:1px solid var(--border);color:var(--fg);text-decoration:none;white-space:nowrap}
+.seg a.on{background:var(--acc);color:#0d1117;font-weight:700;border-color:var(--acc)}
+.navline{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.navline .sep{color:var(--muted)}
+.bc-cur{margin-left:8px}
+.top .in{padding:6px 14px;min-height:44px}
+.top .in .bc{flex:0 0 auto;white-space:nowrap}
+
+@media print{
+.top,.navline{display:none}
+body{background:#fff}
+.wrap{max-width:none;padding:0 6px}
+body,h1,h2,h3,h4,p,li,td,th,dt,dd{color:#000!important}
+.card{background:#fff!important;overflow:visible;border-color:#888}
+table{border-color:#666}
+a{color:#0048a0}
+svg text{fill:#000}th,td{background:#fff!important;color:#000}body{border-top:none}
+}
+</style></head>
+<body>
+<div class="top"><div class="in">
+<a class="bc" href="index.html">⌂ 07 給水與水質</a><span class="bc-cur">工法</span>
+<span class="seg"><a href="07_給水與水質_法規.html">📜 法規</a><a class="on" href="07_給水與水質_工法.html">🔧 工法</a></span>
+<div class="toc"><a href="#sec1">給水系統流程</a><a href="#sec2">施工工法要點</a><a href="#sec3">水質管理速查（竣工交付）</a><a href="#checklist">⚠️應注意項目 Checklist</a><a href="#tabs">本類頁簽</a></div>
+</div></div>
+
+<div class="wrap">
+
+<h1>07 給水與水質｜工法</h1>
+
+<p style="color:var(--muted)">原水→軟化→除氧→給水泵→鍋爐的全鏈施工。水質指標引 GB/T 15712（工業鍋爐級），自動給水控制與 09 類儀控銜接。</p>
+
+<h2 id="sec1">給水系統流程</h2>
+<div class="card" style="overflow-x:auto">
+<svg width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-label="給水系統流程">
+<defs><marker id="aw" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#39c5cf"/></marker></defs>
+<g font-size="12.5" text-anchor="middle">
+<rect x="15" y="60" width="115" height="54" rx="8" fill="#161b22" stroke="#8b949e"/><text x="72" y="82" fill="#e6edf3">原水（自來水）</text><text x="72" y="100" fill="#8b949e" font-size="11">水質因地區而異</text>
+<rect x="150" y="60" width="140" height="54" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="220" y="82" fill="#e6edf3">軟水器（離子交換）</text><text x="220" y="100" fill="#8b949e" font-size="11">再生：鹽＋廢水排放</text>
+<rect x="310" y="60" width="150" height="54" rx="8" fill="#12161d" stroke="#3fb950" stroke-width="2"/><text x="385" y="82" fill="#3fb950" font-weight="bold">除氧槽（噴射式）</text><text x="385" y="100" fill="#8b949e" font-size="11">蒸汽噴射除氧＋高點排氣</text>
+<rect x="480" y="60" width="130" height="54" rx="8" fill="#161b22" stroke="#39c5cf"/><text x="545" y="82" fill="#e6edf3">給水（除氧）泵</text><text x="545" y="100" fill="#8b949e" font-size="11">靜壓頭由槽高度提供</text>
+<rect x="630" y="60" width="120" height="54" rx="8" fill="#161b22" stroke="#d29922"/><text x="690" y="82" fill="#e6edf3">（降溫／預熱）</text><text x="690" y="100" fill="#8b949e" font-size="11">依鍋爐型別</text>
+<rect x="770" y="60" width="120" height="54" rx="8" fill="#12161d" stroke="#bc8cff" stroke-width="2"/><text x="830" y="82" fill="#bc8cff" font-weight="bold">鍋爐給水</text><text x="830" y="100" fill="#8b949e" font-size="11">水位控制迴路</text>
+<line x1="130" y1="87" x2="148" y2="87" stroke="#39c5cf" stroke-width="2" marker-end="url(#aw)"/>
+<line x1="290" y1="87" x2="308" y2="87" stroke="#39c5cf" stroke-width="2" marker-end="url(#aw)"/>
+<line x1="460" y1="87" x2="478" y2="87" stroke="#39c5cf" stroke-width="2" marker-end="url(#aw)"/>
+<line x1="610" y1="87" x2="628" y2="87" stroke="#39c5cf" stroke-width="2" marker-end="url(#aw)"/>
+<line x1="750" y1="87" x2="768" y2="87" stroke="#39c5cf" stroke-width="2" marker-end="url(#aw)"/>
+<text x="500" y="150" fill="#8b949e" font-size="12">加壓除氧槽＝壓力容器義務（法規頁）；常壓除氧槽排氣管須導至通風處（不排向進氣口／人行）。</text>
+<text x="500" y="172" fill="#8b949e" font-size="12">軟化後水質（GB/T 15712 工業鍋爐）：硬度 ≤0.030 mmol/L、pH≥7、溶解氧 除氧後 ≤0.05 mg/L（除氧槽出水）。</text>
+</g>
+</svg>
+</div>
+
+<h2 id="sec2">施工工法要點</h2>
+<div class="card">
+<ol>
+<li><b>除氧槽</b>：高點<b>排氣管</b>導至通風處（常壓型排至大氣、加壓型經安全／通風）；槽體<b>水位計＋高水位保護</b>；安裝<b>抬高（靜壓頭）</b>使給水泵 NPSH 足夠（泵吸側壓力＋槽高 − 汽化壓 ≥ 3 m 汽化壓餘量，以泵型錄核）。</li>
+<li><b>給水泵</b>：吸側短直、加減振；出口<b>止回＋閥</b>；<b>流量調節</b>（閥／變頻）；低低水位<b>停泵＋鍋爐熄火聯鎖</b>（09 類）。</li>
+<li><b>軟水器</b>：離子交換柱＋<b>再生系統</b>（鹽箱、廢水排水管、定時／流量再生）；<b>出口水質監測</b>（硬度／導電率）；樹脂與鹽為耗材，列入保養。</li>
+<li><b>水質監控點</b>：原水、軟化後、除氧後、鍋爐水各設<b>取樣閥／導電率計／pH 計</b>（09 類），紀錄表入 O&amp;M。</li>
+<li><b>自動給水控制</b>：鍋爐水位<b>三水位保護</b>——高水位（停泵／報警）、低低水位（<b>熄火聯鎖</b>，鍋爐安全必要）、低水位（補水）；依鍋爐自動控制系統要求接線（09 類）。</li>
+<li><b>醫院端</b>：供滅菌之給水用<b>軟水或純水（蒸餾／RO）</b>，純水儲槽防二次污染（蓋、通氣過濾）；水質導電率紀錄（11 類）。</li>
+<li><b>防凍</b>：室外給水管／水處理設備冬季<b>排空或伴熱</b>（10 類保溫）。</li>
+</ol>
+</div>
+
+<h2 id="sec3">水質管理速查（竣工交付）</h2>
+<div class="card">
+<table>
+<tr><th>項目</th><th>控制值（工業鍋爐級）</th><th>頻率</th><th>異常處理</th></tr>
+<tr><td>軟化水硬度</td><td>≤0.030 mmol/L</td><td>每週（或每日快檢）</td><td>軟化器再生、查樹脂</td></tr>
+<tr><td>除氧槽溶解氧</td><td>≤0.05 mg/L</td><td>每週</td><td>查排氣／蒸汽噴射量</td></tr>
+<tr><td>鍋爐水 pH</td><td>10.0–12.0</td><td>每週</td><td>鹼劑補給（防氧蝕＋防垢）</td></tr>
+<tr><td>鍋爐水鹼度</td><td>以設計值（常 4–14 mmol/L）</td><td>每週</td><td>排水量調整（防鹼中毒）</td></tr>
+<tr><td>蒸汽含鹽／帶水</td><td>導電率依型錄</td><td>每月</td><td>查液位控制、排氣閥</td></tr>
+</table>
+<p style="color:var(--muted);font-size:13px">數值為工程參考（GB/T 15712），以鍋爐廠與水處理設計書為準；醫院純水另依醫療用水要求。</p>
+</div>
+
+<h2 id="checklist">應注意項目 Checklist</h2>
+<div class="card">
+<details open><summary>除氧槽與泵</summary>
+<ul>
+<li>□ 排氣管導通風處、不排向進氣口；□ 加壓槽壓力容器義務（竣工＋定期檢查排程）。</li>
+<li>□ 給水泵 NPSH 核過（槽高＋吸側壓力）；□ 低低水位熄火聯鎖試過。</li>
+</ul></details>
+<details><summary>水處理與監控</summary>
+<ul>
+<li>□ 軟化器再生系統完整（鹽、廢水、定時）；□ 出口水質監測點齊；□ 水質紀錄表已入 O&amp;M。</li>
+<li>□ 純水端（醫院）防二次污染（蓋＋通氣過濾）。</li>
+</ul></details>
+<details><summary>常見問題快診</summary>
+<ul>
+<li><b>鍋爐氧蝕（針孔）</b>：除氧失效／排氣不足→查除氧槽、排氣管。</li>
+<li><b>水垢增多</b>：軟化失效（硬度回升）→查樹脂、再生週期。</li>
+<li><b>蒸汽帶水</b>：水位偏高、排氣閥卡→水位控制（09 類）、排氣閥。</li>
+</ul></details>
+</div>
+
+<h2 id="tabs">本類頁簽</h2>
+<div class="card navline"><a href="06_安全與減壓設備_工法.html">← 安全與減壓設備</a><span class="sep">·</span><a href="08_燃燒與煙道_工法.html">燃燒與煙道 →</a><span class="sep">·</span><a href="12_法規總表.html">📋 法規總表</a></div>
+<p style="color:var(--muted);font-size:12.5px">版本 2026-12-29</p>
+</div>
+</body>
+</html>
